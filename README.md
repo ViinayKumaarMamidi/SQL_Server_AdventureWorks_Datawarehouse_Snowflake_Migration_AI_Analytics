@@ -1,9 +1,9 @@
 # AdventureWorks on Snowflake – End-to-End AI Analytics Platform
 
-An end-to-end, beginner-friendly Snowflake project that takes the Microsoft **AdventureWorks2022** OLTP database from a
-local SQL Server, migrates it to Snowflake with **Snowpark (Python)**, and builds a complete governed analytics stack on top:
+An end-to-end, Snowflake project that takes the Microsoft **AdventureWorks2022** Operational Data Store (ODS) Database tables from a
+local SQL Server, migrates it to Snowflake with **Snowpark (Python)**, and builds a complete Snowflake **AdventureWorks_DW** with Facts and Dimensions tables and Snowflake **AdventureWorks_Reporting**  with aggregated tables on the top of facts and dimensions which contains governed analytics stack on top with Semantic Views, Business Ontology, Cortex Search Service and Snowflake AI Agent:
 
-1. **Migration** – 71 SQL Server tables → Snowflake database `ADVENTUREWORKS`
+1. **Migration** – 71 SQL Server tables → Snowflake database `ADVENTUREWORKS ODS`
 2. **Data Warehouse** – Kimball star schema `ADVENTUREWORKS_DW.DBO` (12 dimensions + 7 facts) built *only* from Snowflake data
 3. **Data Quality** – 137 Data Metric Functions (DMFs) with expectations on the warehouse, 49 more on the reporting layer
 4. **Synthetic 2026 data** – reproducible test data for every DW table, plus DDL / DQ / CSV export
