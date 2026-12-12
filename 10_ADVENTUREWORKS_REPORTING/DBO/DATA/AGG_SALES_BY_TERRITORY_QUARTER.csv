@@ -1,0 +1,299 @@
+CALENDARYEAR,CALENDARQUARTER,SALESTERRITORYGROUP,SALESTERRITORYCOUNTRY,SALESTERRITORYREGION,CHANNEL,ORDER_COUNT,UNITS_SOLD,SALES_AMOUNT,GROSS_PROFIT,AVG_ORDER_VALUE
+2026,2,North America,Canada,Canada,Reseller,121,4033,1711761.25,-41998.54,14146.79
+2026,2,North America,United States,Southeast,Reseller,107,3518,1725096.85,-27011.25,16122.40
+2026,3,North America,United States,Northwest,Reseller,103,3239,1396361.35,-45235.99,13556.91
+2026,4,Europe,Germany,Germany,Reseller,52,1668,732835.73,-32788.08,14092.99
+2026,2,North America,United States,Northeast,Reseller,59,1782,743805.91,-20345.64,12606.88
+2026,3,North America,United States,Southeast,Reseller,73,2156,825846.33,-10186.49,11312.96
+2026,4,North America,United States,Central,Reseller,65,1615,871564.26,-21939.12,13408.68
+2026,1,North America,United States,Southeast,Reseller,84,2628,1190730.62,-86572.59,14175.36
+2026,1,North America,United States,Northeast,Reseller,63,2015,936430.23,-25587.35,14863.97
+2026,2,North America,United States,Central,Reseller,71,2331,1046916.84,-34576.13,14745.31
+2026,3,Europe,France,France,Reseller,52,1653,782276.65,-20280.42,15043.78
+2026,2,Europe,United Kingdom,United Kingdom,Reseller,55,1805,638761.74,-26119.36,11613.85
+2026,3,Europe,Germany,Germany,Reseller,52,1706,904239.66,-32853.72,17389.22
+2014,1,North America,Canada,Canada,Internet,738,1779,280392.24,121509.20,379.94
+2012,4,North America,United States,Northwest,Internet,87,87,145854.06,61419.05,1676.48
+2014,2,North America,United States,Southwest,Internet,1077,2723,826932.02,350018.37,767.81
+2013,3,Europe,France,France,Internet,426,1038,268905.07,111994.98,631.23
+2014,1,Europe,Germany,Germany,Internet,530,1341,500712.78,208510.26,944.74
+2013,1,Europe,France,France,Internet,97,97,171753.62,69700.53,1770.66
+2013,3,Europe,United Kingdom,United Kingdom,Internet,545,1416,408339.34,169035.11,749.25
+2012,3,North America,United States,Northwest,Internet,80,80,150232.95,61945.87,1877.91
+2012,2,Europe,France,France,Internet,53,53,129741.55,51699.52,2447.95
+2012,3,Europe,France,France,Internet,70,70,134661.54,55431.11,1923.74
+2012,3,North America,Canada,Canada,Internet,55,55,108146.19,42624.55,1966.29
+2026,4,North America,United States,Northeast,Reseller,68,2361,1015399.66,-47301.55,14932.35
+2026,2,Pacific,Australia,Australia,Reseller,45,1408,672457.72,-26819.46,14943.50
+2026,3,North America,United States,Southwest,Reseller,144,4245,1909268.28,-65812.30,13258.81
+2026,1,Europe,Germany,Germany,Reseller,33,954,518200.80,-31259.28,15703.05
+2013,1,Europe,Germany,Germany,Internet,102,102,192654.04,79214.53,1888.77
+2014,2,North America,United States,Northwest,Internet,855,2086,543307.01,229358.09,635.45
+2012,3,Pacific,Australia,Australia,Internet,235,235,454775.12,187193.26,1935.21
+2013,1,North America,United States,Southwest,Internet,96,96,145561.01,62350.68,1516.26
+2011,4,Europe,Germany,Germany,Internet,38,38,108153.91,44129.76,2846.16
+2012,2,North America,United States,Southwest,Internet,160,160,434807.56,175126.76,2717.55
+2012,4,Europe,United Kingdom,United Kingdom,Internet,101,101,183594.46,75652.95,1817.77
+2012,2,Europe,Germany,Germany,Internet,59,59,146280.63,58893.21,2479.33
+2011,4,Europe,France,France,Internet,36,36,107722.12,43186.38,2992.28
+2012,2,North America,United States,Northwest,Internet,103,103,288602.66,114343.02,2801.97
+2012,1,Europe,United Kingdom,United Kingdom,Internet,36,36,118653.96,47891.18,3295.94
+2011,2,Europe,Germany,Germany,Internet,10,10,35604.42,14150.62,3560.44
+2014,1,North America,United States,Northeast,Internet,2,3,107.48,63.72,53.74
+2026,1,North America,United States,Southwest,Internet,488,2015,1455814.37,545825.93,2983.23
+2026,3,North America,United States,Northwest,Internet,395,1678,1199430.51,454896.84,3036.53
+2026,1,North America,Canada,Canada,Internet,167,670,466792.07,175583.89,2795.16
+2026,3,North America,Canada,Canada,Internet,197,774,583767.70,219745.22,2963.29
+2026,4,North America,United States,Northeast,Internet,5,28,21956.13,8569.67,4391.23
+2013,2,Europe,Germany,Germany,Reseller,23,1974,444158.45,-69064.85,19311.24
+2013,2,North America,Canada,Canada,Reseller,62,5626,1511521.85,1907.39,24379.38
+2013,3,Pacific,Australia,Australia,Reseller,31,1569,446345.27,-39910.22,14398.23
+2012,3,North America,United States,Southeast,Reseller,39,1971,673269.14,29907.97,17263.31
+2012,2,North America,United States,Northwest,Reseller,40,2860,1002865.52,-70914.12,25071.64
+2014,1,Pacific,Australia,Australia,Reseller,30,833,375481.04,-6797.56,12516.03
+2013,3,North America,United States,Northeast,Reseller,35,2519,643574.88,-17062.40,18387.85
+2013,3,North America,United States,Northwest,Reseller,61,4380,1529208.93,-24175.57,25069.00
+2012,2,North America,Canada,Canada,Reseller,51,4533,1474263.67,-94207.60,28907.13
+2011,4,North America,United States,Northeast,Reseller,20,600,343962.56,1045.85,17198.13
+2026,2,Europe,France,France,Reseller,54,1666,852175.85,-16927.00,15781.03
+2014,1,Pacific,Australia,Australia,Internet,1314,3142,1258813.32,506010.72,958.00
+2014,1,North America,United States,Southwest,Internet,1196,2975,952561.61,396320.15,796.46
+2013,1,Europe,United Kingdom,United Kingdom,Internet,103,103,179501.68,73467.36,1742.73
+2013,3,North America,Canada,Canada,Internet,712,1662,169163.23,75680.00,237.59
+2013,4,Pacific,Australia,Australia,Internet,1214,2805,1111626.12,442111.63,915.67
+2013,4,Europe,United Kingdom,United Kingdom,Internet,630,1649,555743.55,227696.41,882.13
+2012,1,Europe,Germany,Germany,Internet,54,54,162705.34,65439.49,3013.06
+2013,1,North America,United States,Northwest,Internet,91,91,137669.93,58290.46,1512.86
+2014,1,North America,United States,Southeast,Internet,4,12,3490.06,1403.10,872.52
+2012,1,North America,Canada,Canada,Internet,76,76,268077.95,106169.68,3527.34
+2012,2,North America,Canada,Canada,Internet,56,56,161875.81,64819.51,2890.64
+2013,4,North America,United States,Central,Internet,2,5,88.74,55.55,44.37
+2011,3,Europe,France,France,Internet,21,21,65921.31,26404.12,3139.11
+2011,2,Europe,United Kingdom,United Kingdom,Internet,13,13,37498.43,15078.39,2884.49
+2026,3,Pacific,Australia,Australia,Reseller,45,1429,649102.71,-27871.08,14424.50
+2012,1,Pacific,Australia,Australia,Internet,193,193,632631.03,256004.89,3277.88
+2013,2,Europe,Germany,Germany,Internet,138,266,226927.49,92487.63,1644.40
+2011,4,Pacific,Australia,Australia,Internet,216,216,707978.22,286553.75,3277.68
+2013,2,North America,United States,Southwest,Internet,215,415,329381.18,140456.17,1532.01
+2013,1,North America,Canada,Canada,Internet,36,36,63847.47,27895.54,1773.54
+2012,1,North America,United States,Southwest,Internet,129,129,404756.49,161013.30,3137.65
+2011,3,North America,United States,Northwest,Internet,48,48,153158.97,61341.89,3190.81
+2014,2,North America,United States,Northeast,Internet,3,12,2458.18,1141.61,819.39
+2013,3,North America,United States,Northeast,Internet,1,2,7.28,4.56,7.28
+2026,4,North America,Canada,Canada,Internet,164,626,521329.87,201305.03,3178.84
+2026,4,Pacific,Australia,Australia,Internet,354,1424,978163.43,373866.35,2763.17
+2026,2,Europe,France,France,Internet,201,790,603239.54,232357.51,3001.19
+2026,4,Europe,United Kingdom,United Kingdom,Internet,190,794,636556.09,240560.81,3350.30
+2026,3,Pacific,Australia,Australia,Internet,401,1579,1215177.92,469623.62,3030.37
+2026,2,North America,Canada,Canada,Internet,161,681,550134.98,202673.21,3416.99
+2026,3,North America,United States,Southwest,Internet,467,1841,1357431.17,513480.57,2906.70
+2026,3,Europe,United Kingdom,United Kingdom,Internet,206,851,704389.28,268433.51,3419.37
+2026,4,Europe,France,France,Internet,179,672,459302.64,173841.94,2565.94
+2026,1,Europe,Germany,Germany,Internet,193,774,574665.81,210865.10,2977.54
+2026,3,North America,United States,Northeast,Internet,9,38,17005.49,6977.84,1889.50
+2026,1,North America,United States,Southeast,Internet,7,30,27541.69,11458.96,3934.53
+2013,4,North America,United States,Central,Reseller,38,1810,685265.85,6976.59,18033.31
+2013,4,North America,United States,Southeast,Reseller,44,1564,523564.94,4156.60,11899.20
+2013,2,North America,United States,Northeast,Reseller,32,2541,654327.92,-1800.13,20447.75
+2012,4,North America,United States,Central,Reseller,35,1445,612593.49,16383.34,17502.67
+2011,3,North America,United States,Northeast,Reseller,20,500,261064.74,1721.34,13053.24
+2014,2,North America,United States,Southwest,Reseller,34,1747,592627.96,910.12,17430.23
+2013,3,North America,United States,Southwest,Reseller,78,5939,1956974.71,-57817.40,25089.42
+2011,4,North America,United States,Southwest,Reseller,45,1512,1064498.59,37172.43,23655.52
+2013,4,North America,United States,Northwest,Reseller,63,2877,1246715.39,30537.63,19789.13
+2012,1,North America,Canada,Canada,Reseller,60,1768,1224686.00,35453.47,20411.43
+2013,2,North America,United States,Central,Reseller,37,2724,813632.00,3338.02,21990.05
+2014,1,Europe,France,France,Reseller,30,2241,748282.31,-3775.11,24942.74
+2012,3,Europe,France,France,Reseller,18,1198,408816.46,14679.21,22712.03
+2013,2,Europe,United Kingdom,United Kingdom,Reseller,25,1835,496503.72,-31708.12,19860.15
+2013,3,North America,United States,Central,Reseller,35,2729,834966.26,7602.47,23856.18
+2011,3,North America,United States,Southeast,Reseller,29,724,610655.44,29216.09,21057.08
+2013,1,North America,United States,Southeast,Reseller,42,1598,527680.24,24604.69,12563.82
+2014,2,North America,United States,Northeast,Reseller,11,739,240674.29,-9163.31,21879.48
+2012,2,Europe,France,France,Reseller,12,1297,360311.42,8103.40,30025.95
+2011,3,North America,United States,Central,Reseller,21,524,385442.83,17162.22,18354.42
+2013,2,Europe,France,France,Reseller,26,3025,846236.48,-69584.81,32547.56
+2013,4,North America,United States,Northeast,Reseller,35,1636,500814.00,-4876.57,14308.97
+2026,4,Europe,France,France,Reseller,33,952,429422.17,-39481.13,13012.79
+2013,4,Europe,France,France,Internet,504,1302,416323.25,173829.48,826.04
+2012,4,Pacific,Australia,Australia,Internet,268,268,498375.04,206256.58,1859.61
+2014,2,North America,United States,Central,Internet,3,8,157.23,98.43,52.41
+2026,1,North America,United States,Northwest,Internet,357,1337,985267.79,368124.40,2759.85
+2026,2,Europe,United Kingdom,United Kingdom,Internet,215,861,645739.20,246542.53,3003.44
+2026,1,Europe,France,France,Internet,187,803,670380.24,256748.81,3584.92
+2026,2,Europe,Germany,Germany,Internet,202,810,653095.54,245355.75,3233.15
+2026,4,North America,United States,Central,Internet,5,22,14547.00,5756.73,2909.40
+2026,1,North America,United States,Central,Internet,11,31,29799.92,11995.69,2709.08
+2012,3,North America,Canada,Canada,Reseller,64,4751,1471014.79,76957.54,22984.61
+2012,4,North America,Canada,Canada,Reseller,66,3141,1103616.54,49221.40,16721.46
+2012,4,North America,United States,Northeast,Reseller,29,1626,696666.44,22366.55,24022.98
+2012,4,North America,United States,Southwest,Reseller,67,4172,1588285.03,57800.57,23705.75
+2014,2,North America,Canada,Canada,Reseller,34,2018,585197.06,5551.30,17211.68
+2012,3,North America,United States,Northwest,Reseller,46,2479,919818.06,63690.16,19996.04
+2013,4,Europe,Germany,Germany,Reseller,34,1368,428811.22,-2865.57,12612.09
+2011,4,North America,United States,Northwest,Reseller,32,1020,1041241.61,55173.04,32538.80
+2012,3,North America,United States,Southwest,Reseller,69,6176,2212460.86,91032.02,32064.65
+2014,2,North America,United States,Northwest,Reseller,23,1230,516852.50,3258.77,22471.85
+2011,2,North America,United States,Southwest,Reseller,7,238,100056.43,204.06,14293.78
+2014,2,Pacific,Australia,Australia,Reseller,17,893,231542.10,-211.94,13620.12
+2013,2,North America,United States,Northwest,Reseller,46,3729,1209141.38,-40014.77,26285.68
+2013,1,North America,United States,Central,Reseller,37,1539,657593.16,18673.34,17772.79
+2013,3,North America,United States,Southeast,Internet,2,4,36.76,23.01,18.38
+2026,2,North America,United States,Southeast,Internet,5,22,6143.48,1882.92,1228.70
+2013,3,Europe,Germany,Germany,Reseller,36,2097,510552.20,-26241.61,14182.01
+2014,2,North America,United States,Southeast,Reseller,14,735,269604.57,-7630.64,19257.47
+2011,2,North America,United States,Central,Reseller,4,40,19243.06,845.21,4810.77
+2026,2,North America,United States,Central,Internet,9,34,36238.91,13835.27,4026.55
+2013,1,Europe,United Kingdom,United Kingdom,Reseller,16,863,276140.34,14015.50,17258.77
+2014,1,North America,United States,Central,Internet,2,2,75.48,25.87,37.74
+2012,3,North America,United States,Southeast,Internet,1,1,782.99,296.28,782.99
+2013,2,North America,United States,Northeast,Internet,1,1,2049.10,943.29,2049.10
+2013,2,North America,United States,Southeast,Internet,1,1,2071.42,953.56,2071.42
+2026,1,North America,United States,Synthetic Region,Internet,1,7,416.27,139.98,416.27
+2026,4,North America,United States,Southeast,Reseller,65,2035,853180.11,-11042.49,13125.85
+2026,1,North America,United States,Central,Reseller,96,3106,1537993.90,-66188.65,16020.77
+2026,4,North America,United States,Northwest,Reseller,90,2891,1257853.90,-18594.06,13976.15
+2026,2,North America,United States,Northwest,Reseller,85,2652,1168962.56,-34831.19,13752.50
+2026,4,North America,Canada,Canada,Reseller,114,3678,1763278.57,-55075.53,15467.36
+2026,3,North America,United States,Northeast,Reseller,71,2251,830236.71,-20945.25,11693.47
+2026,3,North America,United States,Central,Reseller,85,2217,910404.23,-25313.63,10710.64
+2026,2,North America,United States,Southwest,Reseller,131,4253,2133116.38,-70778.83,16283.33
+2026,3,North America,Canada,Canada,Reseller,128,3868,1700178.18,-48764.80,13282.64
+2026,1,North America,Canada,Canada,Reseller,119,3235,1633545.97,-56774.83,13727.28
+2026,1,North America,United States,Southwest,Reseller,125,3843,1501419.81,-33192.42,12011.36
+2026,1,Pacific,Australia,Australia,Reseller,46,1336,661834.96,-33381.70,14387.72
+2026,1,North America,United States,Northwest,Reseller,91,2778,1339531.26,-41043.65,14720.12
+2026,4,Pacific,Australia,Australia,Reseller,31,936,425793.32,-3504.40,13735.27
+2014,2,Europe,Germany,Germany,Internet,482,1253,414969.09,173461.76,860.93
+2014,2,Europe,France,France,Internet,449,1131,351096.34,146014.08,781.95
+2013,3,Pacific,Australia,Australia,Internet,1036,2503,862328.32,347489.50,832.36
+2013,2,Europe,France,France,Internet,143,242,244235.62,99648.65,1707.94
+2011,4,North America,United States,Northwest,Internet,95,95,300851.90,119795.25,3166.86
+2011,2,Pacific,Australia,Australia,Internet,62,62,209652.90,85329.18,3381.50
+2012,4,North America,Canada,Canada,Internet,32,32,49376.53,20870.74,1543.02
+2013,2,North America,Canada,Canada,Internet,53,107,74606.68,31300.43,1407.67
+2012,4,North America,United States,Southwest,Internet,121,121,195910.80,83997.99,1619.10
+2026,4,North America,United States,Southwest,Reseller,121,3968,1750305.38,-56145.17,14465.33
+2026,1,Europe,France,France,Reseller,53,1605,498709.78,-11969.62,9409.62
+2026,4,Europe,United Kingdom,United Kingdom,Reseller,34,1055,382267.35,-17473.08,11243.16
+2013,4,North America,United States,Southwest,Internet,1125,2845,830653.50,348579.21,738.36
+2014,1,North America,United States,Northwest,Internet,868,2145,551099.81,230633.41,634.91
+2013,3,North America,United States,Southwest,Internet,995,2442,611693.29,258762.91,614.77
+2012,3,North America,United States,Southwest,Internet,113,113,188336.85,77329.33,1666.70
+2013,2,Pacific,Australia,Australia,Internet,360,602,653508.01,275076.37,1815.30
+2014,2,North America,Canada,Canada,Internet,733,1762,279672.66,120608.95,381.55
+2012,1,North America,United States,Northwest,Internet,66,66,213747.26,85928.85,3238.59
+2011,4,North America,Canada,Canada,Internet,36,36,116537.91,46468.59,3237.16
+2013,2,North America,United States,Northwest,Internet,129,237,191748.40,81236.45,1486.42
+2011,3,Europe,United Kingdom,United Kingdom,Internet,56,56,172637.77,69488.15,3082.82
+2012,3,Europe,United Kingdom,United Kingdom,Internet,95,95,168220.55,68323.18,1770.74
+2014,2,Europe,United Kingdom,United Kingdom,Internet,565,1449,473048.78,196341.34,837.25
+2013,1,Pacific,Australia,Australia,Internet,327,327,615889.63,262365.49,1883.45
+2011,3,North America,United States,Southwest,Internet,101,101,325378.97,129277.27,3221.57
+2011,2,North America,United States,Southwest,Internet,22,22,69906.14,27671.26,3177.55
+2013,4,North America,United States,Southeast,Internet,3,6,2520.76,1180.05,840.25
+2026,3,Europe,Germany,Germany,Internet,214,853,666707.23,249897.61,3115.45
+2026,2,North America,United States,Southwest,Internet,532,2126,1677129.66,639010.21,3152.50
+2026,1,Pacific,Australia,Australia,Internet,331,1306,994141.39,377734.05,3003.45
+2026,4,North America,United States,Southwest,Internet,446,1799,1279031.61,489672.24,2867.78
+2026,4,Europe,Germany,Germany,Internet,163,658,502946.16,187625.65,3085.56
+2026,1,North America,United States,Northeast,Internet,13,46,27553.44,9651.32,2119.50
+2013,1,North America,Canada,Canada,Reseller,58,3629,1300760.45,49840.59,22426.90
+2013,4,Europe,France,France,Reseller,29,1734,662498.20,-2202.74,22844.77
+2013,3,Europe,United Kingdom,United Kingdom,Reseller,30,2784,810975.52,-24263.43,27032.52
+2013,1,North America,United States,Northeast,Reseller,31,2091,828575.99,35670.00,26728.26
+2013,1,North America,United States,Southwest,Reseller,67,4341,1627318.87,60362.66,24288.34
+2012,4,North America,United States,Northwest,Reseller,45,1607,728974.15,44256.47,16199.43
+2012,1,North America,United States,Northeast,Reseller,29,741,434626.13,2524.90,14987.11
+2014,2,Europe,France,France,Reseller,9,445,119236.30,-3104.24,13248.48
+2026,1,Europe,United Kingdom,United Kingdom,Reseller,44,1489,727226.33,-25347.62,16527.87
+2026,3,Europe,United Kingdom,United Kingdom,Reseller,51,2018,946268.23,-54639.13,18554.28
+2013,4,North America,United States,Northwest,Internet,889,2201,611389.51,260638.67,687.73
+2026,2,Europe,Germany,Germany,Reseller,41,1148,439449.50,-7683.26,10718.28
+2013,4,North America,Canada,Canada,Internet,822,1993,325442.97,139597.36,395.92
+2013,3,North America,United States,Northwest,Internet,728,1735,303617.60,131029.24,417.06
+2011,3,Pacific,Australia,Australia,Internet,185,185,614525.18,247347.32,3321.76
+2013,4,Europe,Germany,Germany,Internet,482,1280,443747.69,182216.40,920.64
+2013,3,Europe,Germany,Germany,Internet,420,1053,318369.96,130463.57,758.02
+2014,1,Europe,United Kingdom,United Kingdom,Internet,642,1613,574022.23,237408.30,894.12
+2014,1,Europe,France,France,Internet,551,1434,455463.85,187645.88,826.61
+2013,2,Europe,United Kingdom,United Kingdom,Internet,151,281,256135.28,102907.47,1696.26
+2011,4,North America,United States,Southwest,Internet,123,123,402271.39,160860.01,3270.50
+2012,1,Europe,France,France,Internet,40,40,113144.40,45499.25,2828.61
+2011,4,Europe,United Kingdom,United Kingdom,Internet,48,48,152752.41,61481.73,3182.34
+2014,2,Pacific,Australia,Australia,Internet,1112,2611,901895.69,362733.00,811.06
+2013,4,North America,United States,Northeast,Internet,3,9,1910.43,749.59,636.81
+2012,2,Europe,United Kingdom,United Kingdom,Internet,46,46,111563.76,45719.21,2425.30
+2014,2,North America,United States,Southeast,Internet,5,14,2553.87,1180.13,510.77
+2012,4,Europe,France,France,Internet,81,81,144874.71,58941.41,1788.58
+2011,2,North America,Canada,Canada,Internet,7,7,21965.44,8797.73,3137.92
+2012,2,Pacific,Australia,Australia,Internet,196,196,539001.99,221383.38,2750.01
+2011,2,Europe,France,France,Internet,13,13,40174.33,16269.34,3090.33
+2013,2,North America,United States,Central,Internet,1,1,2071.42,953.56,2071.42
+2026,2,Pacific,Australia,Australia,Internet,444,1833,1367565.32,519630.67,3080.10
+2026,1,Europe,United Kingdom,United Kingdom,Internet,194,825,613029.81,235804.19,3159.95
+2026,2,North America,United States,Northwest,Internet,341,1384,1093908.87,420659.34,3207.94
+2026,4,North America,United States,Northwest,Internet,304,1266,860809.17,328498.77,2831.61
+2026,3,North America,United States,Southeast,Internet,13,57,39229.49,13593.12,3017.65
+2026,2,North America,United States,Northeast,Internet,10,36,17188.70,7190.36,1718.87
+2026,3,North America,United States,Synthetic Region,Internet,3,13,16800.55,6482.49,5600.18
+2026,3,North America,United States,Central,Internet,9,28,21640.18,8339.08,2404.46
+2026,4,North America,United States,Southeast,Internet,8,34,37257.17,13552.71,4657.15
+2026,4,North America,United States,Synthetic Region,Internet,1,1,61.92,34.43,61.92
+2012,2,North America,United States,Southwest,Reseller,57,4630,1650597.82,-207557.02,28957.86
+2012,1,North America,United States,Southeast,Reseller,42,1244,1100443.13,50508.46,26201.03
+2011,4,North America,Canada,Canada,Reseller,40,1287,804249.19,21750.08,20106.23
+2013,3,Europe,France,France,Reseller,31,2735,890320.34,-8508.46,28720.01
+2013,4,North America,United States,Southwest,Reseller,77,3910,1557739.96,-4686.17,20230.39
+2011,2,North America,United States,Northeast,Reseller,4,51,21598.39,89.13,5399.60
+2014,1,North America,United States,Southeast,Reseller,46,1766,599955.71,2284.81,13042.52
+2011,4,North America,United States,Southeast,Reseller,31,900,890570.38,42159.01,28728.08
+2013,3,North America,United States,Southeast,Reseller,45,2369,684694.37,-25618.44,15215.43
+2013,3,North America,Canada,Canada,Reseller,72,5733,1512545.21,-41269.58,21007.57
+2011,3,North America,Canada,Canada,Reseller,40,1130,757529.20,29449.37,18938.23
+2012,1,North America,United States,Central,Reseller,30,939,849582.72,38272.73,28319.42
+2012,2,North America,United States,Central,Reseller,31,2040,762087.53,-19955.21,24583.47
+2014,1,North America,Canada,Canada,Reseller,69,4152,1245551.04,19263.51,18051.46
+2014,1,North America,United States,Northeast,Reseller,37,1879,535137.84,-1348.63,14463.18
+2014,1,Europe,United Kingdom,United Kingdom,Reseller,30,1860,619504.01,-772.69,20650.13
+2011,3,North America,United States,Southwest,Reseller,41,1242,845205.84,34385.33,20614.78
+2013,4,Pacific,Australia,Australia,Reseller,30,1114,356861.27,-1448.74,11895.38
+2013,2,North America,United States,Southeast,Reseller,43,2480,659378.89,3355.00,15334.39
+2011,4,North America,United States,Central,Reseller,25,741,595674.70,23326.40,23826.99
+2012,4,Europe,France,France,Reseller,16,733,265602.85,12007.21,16600.18
+2014,2,North America,United States,Central,Reseller,13,854,298063.73,649.80,22927.98
+2013,4,Europe,United Kingdom,United Kingdom,Reseller,28,1825,650083.12,1947.36,23217.25
+2014,1,North America,United States,Central,Reseller,36,1972,657568.29,-2408.39,18265.79
+2013,1,Europe,France,France,Reseller,17,940,306233.56,15075.94,18013.74
+2012,4,Europe,Germany,Germany,Internet,80,80,139827.66,57348.45,1747.85
+2012,3,Europe,Germany,Germany,Internet,56,56,101257.10,40009.30,1808.16
+2011,3,Europe,Germany,Germany,Internet,33,33,103102.21,41045.78,3124.31
+2011,3,North America,Canada,Canada,Internet,19,19,58739.77,23579.23,3091.57
+2011,2,North America,United States,Northwest,Internet,19,19,58586.49,23671.03,3083.50
+2026,3,Europe,France,France,Internet,196,788,595960.94,226628.98,3040.62
+2012,4,North America,United States,Southeast,Reseller,37,1316,567801.59,18435.13,15345.99
+2012,3,North America,United States,Northeast,Reseller,30,2431,909317.10,31301.99,30310.57
+2014,1,North America,United States,Northwest,Reseller,61,3362,1386491.39,3842.23,22729.37
+2012,2,North America,United States,Southeast,Reseller,47,1999,620633.63,-58902.31,13204.97
+2012,1,North America,United States,Southwest,Reseller,61,2052,1613698.49,55930.74,26454.07
+2012,2,North America,United States,Northeast,Reseller,29,2462,862501.73,16781.67,29741.44
+2012,3,North America,United States,Central,Reseller,34,2116,734294.56,29692.09,21596.90
+2012,1,North America,United States,Northwest,Reseller,43,1255,1285049.54,61664.72,29884.87
+2013,2,North America,United States,Southwest,Reseller,72,6694,2057217.79,-66518.79,28572.47
+2014,1,Europe,Germany,Germany,Reseller,34,1634,500587.14,-6816.40,14723.15
+2014,2,Europe,United Kingdom,United Kingdom,Reseller,14,1172,425979.11,-5034.98,30427.08
+2012,3,Europe,United Kingdom,United Kingdom,Reseller,17,1176,412338.77,24544.56,24255.22
+2011,2,North America,United States,Northwest,Reseller,6,95,93905.61,5248.10,15650.93
+2013,2,Pacific,Australia,Australia,Reseller,17,539,184105.70,-60352.43,10829.75
+2011,2,North America,United States,Southeast,Reseller,10,170,139164.19,7595.56,13916.42
+2013,4,North America,Canada,Canada,Reseller,69,3767,1271629.69,21258.26,18429.42
+2013,1,North America,United States,Northwest,Reseller,46,2202,785683.60,46310.32,17080.08
+2014,1,North America,United States,Southwest,Reseller,76,4187,1599776.43,-16838.46,21049.69
+2011,3,North America,United States,Northwest,Reseller,24,687,689128.33,42019.79,28713.68
+2011,2,North America,Canada,Canada,Reseller,7,226,115360.90,3051.37,16480.13
+2012,2,Europe,United Kingdom,United Kingdom,Reseller,12,929,263422.69,9500.38,21951.89
+2012,4,Europe,United Kingdom,United Kingdom,Reseller,16,749,324061.55,18153.32,20253.85
+2014,2,Europe,Germany,Germany,Reseller,12,445,136986.25,149.11,11415.52
+2013,3,North America,United States,Central,Internet,1,4,607.96,217.51,607.96
+2012,4,North America,United States,Southeast,Internet,1,1,782.99,296.28,782.99
+2026,2,North America,United States,Synthetic Region,Internet,2,9,9072.68,2806.85,4536.34

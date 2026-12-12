@@ -1,0 +1,164 @@
+name: SV_CUSTOMER_ANALYTICS
+description: "AdventureWorks internet customer analytics: demographics, value and segments"
+execute_as: OWNER
+tables:
+  - name: CUSTOMERS
+    synonyms:
+      - customer summary
+      - customer lifetime value
+    description: "Lifetime internet sales, demographics and segment per customer"
+    base_table:
+      database: ADVENTUREWORKS_REPORTING
+      schema: DBO
+      table: AGG_CUSTOMER_SALES_SUMMARY
+    primary_key:
+      columns:
+        - CUSTOMERKEY
+    unique_keys:
+      - columns:
+          - CUSTOMERALTERNATEKEY
+    dimensions:
+      - name: CITY
+        expr: CITY
+        data_type: VARCHAR(16777216)
+        access_modifier: public_access
+      - name: COUNTRY
+        expr: COUNTRY
+        data_type: VARCHAR(16777216)
+        access_modifier: public_access
+      - name: CUSTOMER_KEY
+        expr: CUSTOMERKEY
+        data_type: "NUMBER(38,0)"
+        access_modifier: public_access
+      - name: CUSTOMER_NAME
+        synonyms:
+          - name
+          - customer
+        expr: CUSTOMER_NAME
+        data_type: VARCHAR(16777216)
+        access_modifier: public_access
+      - name: CUSTOMER_NUMBER
+        synonyms:
+          - account number
+        description: e.g. AW00011000; SYN26... = synthetic 2026 customer
+        expr: CUSTOMERALTERNATEKEY
+        data_type: VARCHAR(16777216)
+        access_modifier: public_access
+      - name: CUSTOMER_SEGMENT
+        synonyms:
+          - segment
+          - value tier
+        description: "High (>= 5,000 lifetime sales), Medium (>= 1,000), Low"
+        expr: CUSTOMER_SEGMENT
+        data_type: VARCHAR(6)
+        access_modifier: public_access
+      - name: EDUCATION
+        expr: ENGLISHEDUCATION
+        data_type: VARCHAR(16777216)
+        access_modifier: public_access
+      - name: FIRST_ORDER_DATE
+        synonyms:
+          - first purchase
+        expr: FIRST_ORDER_DATE
+        data_type: DATE
+        access_modifier: public_access
+      - name: FIRST_ORDER_YEAR
+        synonyms:
+          - acquisition year
+          - cohort
+        expr: YEAR(FIRST_ORDER_DATE)
+        data_type: "NUMBER(4,0)"
+        access_modifier: public_access
+      - name: GENDER
+        description: M or F
+        expr: GENDER
+        data_type: VARCHAR(16777216)
+        access_modifier: public_access
+      - name: LAST_ORDER_DATE
+        synonyms:
+          - last purchase
+          - most recent order
+        expr: LAST_ORDER_DATE
+        data_type: DATE
+        access_modifier: public_access
+      - name: MARITAL_STATUS
+        description: "M = married, S = single"
+        expr: MARITALSTATUS
+        data_type: VARCHAR(16777216)
+        access_modifier: public_access
+      - name: OCCUPATION
+        expr: ENGLISHOCCUPATION
+        data_type: VARCHAR(16777216)
+        access_modifier: public_access
+      - name: STATE_PROVINCE
+        synonyms:
+          - state
+        expr: STATEPROVINCENAME
+        data_type: VARCHAR(16777216)
+        access_modifier: public_access
+      - name: YEARLY_INCOME
+        synonyms:
+          - income
+          - income band
+        description: "Income band, e.g. 25001-50000"
+        expr: YEARLYINCOME
+        data_type: VARCHAR(16777216)
+        access_modifier: public_access
+    facts:
+      - name: CUSTOMER_ORDERS
+        description: Lifetime orders of one customer
+        expr: ORDER_COUNT
+        data_type: "NUMBER(18,0)"
+        access_modifier: public_access
+      - name: CUSTOMER_SALES
+        description: Lifetime sales of one customer
+        expr: SALES_AMOUNT
+        data_type: "NUMBER(38,2)"
+        access_modifier: public_access
+    metrics:
+      - name: AVG_ORDERS_PER_CUSTOMER
+        synonyms:
+          - purchase frequency
+        expr: "ROUND(AVG(ORDER_COUNT), 2)"
+        access_modifier: public_access
+      - name: AVG_ORDER_VALUE
+        synonyms:
+          - AOV
+        expr: "ROUND(DIV0(SUM(SALES_AMOUNT), SUM(ORDER_COUNT)), 2)"
+        access_modifier: public_access
+      - name: AVG_SALES_PER_CUSTOMER
+        synonyms:
+          - average customer value
+          - average lifetime value
+        expr: "ROUND(AVG(SALES_AMOUNT), 2)"
+        access_modifier: public_access
+      - name: CUSTOMER_COUNT
+        synonyms:
+          - number of customers
+          - customers
+        expr: COUNT(CUSTOMERKEY)
+        access_modifier: public_access
+      - name: TOTAL_GROSS_PROFIT
+        synonyms:
+          - profit
+        expr: SUM(GROSS_PROFIT)
+        access_modifier: public_access
+      - name: TOTAL_ORDERS
+        synonyms:
+          - orders
+        expr: SUM(ORDER_COUNT)
+        access_modifier: public_access
+      - name: TOTAL_SALES
+        synonyms:
+          - revenue
+          - sales
+          - lifetime value
+        expr: SUM(SALES_AMOUNT)
+        access_modifier: public_access
+      - name: TOTAL_UNITS_BOUGHT
+        synonyms:
+          - units
+        expr: SUM(UNITS_BOUGHT)
+        access_modifier: public_access
+module_custom_instructions:
+  sql_generation: "Only internet customers who bought at least once are included. Values are lifetime totals, not per year - for yearly trends use SV_SALES_TREND. Customer numbers starting with SYN26 are synthetic 2026 customers."

@@ -1,0 +1,98 @@
+name: SV_TERRITORY_SALES
+description: AdventureWorks sales by territory and quarter
+execute_as: OWNER
+tables:
+  - name: TERRITORY_SALES
+    synonyms:
+      - regional sales
+      - territory performance
+    description: "Quarterly sales by territory group, country, region and channel"
+    base_table:
+      database: ADVENTUREWORKS_REPORTING
+      schema: DBO
+      table: AGG_SALES_BY_TERRITORY_QUARTER
+    primary_key:
+      columns:
+        - CALENDARYEAR
+        - CALENDARQUARTER
+        - SALESTERRITORYGROUP
+        - SALESTERRITORYCOUNTRY
+        - SALESTERRITORYREGION
+        - CHANNEL
+    dimensions:
+      - name: CALENDAR_QUARTER
+        synonyms:
+          - quarter
+          - qtr
+        description: Quarter 1-4
+        expr: CALENDARQUARTER
+        data_type: "NUMBER(38,0)"
+        access_modifier: public_access
+      - name: CALENDAR_YEAR
+        synonyms:
+          - year
+        expr: CALENDARYEAR
+        data_type: "NUMBER(38,0)"
+        access_modifier: public_access
+      - name: CHANNEL
+        synonyms:
+          - sales channel
+        expr: CHANNEL
+        data_type: VARCHAR(8)
+        access_modifier: public_access
+      - name: COUNTRY
+        synonyms:
+          - nation
+        expr: SALESTERRITORYCOUNTRY
+        data_type: VARCHAR(16777216)
+        access_modifier: public_access
+      - name: REGION
+        synonyms:
+          - territory
+          - sales territory
+        description: "e.g. Northwest, Canada, France"
+        expr: SALESTERRITORYREGION
+        data_type: VARCHAR(16777216)
+        access_modifier: public_access
+      - name: TERRITORY_GROUP
+        synonyms:
+          - continent
+          - group
+        description: "North America, Europe, Pacific"
+        expr: SALESTERRITORYGROUP
+        data_type: VARCHAR(16777216)
+        access_modifier: public_access
+    metrics:
+      - name: AVG_ORDER_VALUE
+        synonyms:
+          - AOV
+        expr: "ROUND(DIV0(SUM(SALES_AMOUNT), SUM(ORDER_COUNT)), 2)"
+        access_modifier: public_access
+      - name: GROSS_MARGIN_PCT
+        synonyms:
+          - margin
+        expr: "ROUND(DIV0(SUM(GROSS_PROFIT), SUM(SALES_AMOUNT)) * 100, 2)"
+        access_modifier: public_access
+      - name: TOTAL_GROSS_PROFIT
+        synonyms:
+          - profit
+        expr: SUM(GROSS_PROFIT)
+        access_modifier: public_access
+      - name: TOTAL_ORDERS
+        synonyms:
+          - orders
+        expr: SUM(ORDER_COUNT)
+        access_modifier: public_access
+      - name: TOTAL_SALES
+        synonyms:
+          - revenue
+          - sales
+        expr: SUM(SALES_AMOUNT)
+        access_modifier: public_access
+      - name: TOTAL_UNITS_SOLD
+        synonyms:
+          - units
+        expr: SUM(UNITS_SOLD)
+        access_modifier: public_access
+module_custom_instructions:
+  sql_generation: "Years 2011-2014 are real data; 2026 is synthetic. Sort by calendar_year, calendar_quarter."
