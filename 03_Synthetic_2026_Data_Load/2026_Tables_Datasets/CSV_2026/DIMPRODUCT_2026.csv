@@ -1,0 +1,21 @@
+PRODUCTKEY,PRODUCTALTERNATEKEY,PRODUCTSUBCATEGORYKEY,WEIGHTUNITMEASURECODE,SIZEUNITMEASURECODE,ENGLISHPRODUCTNAME,STANDARDCOST,FINISHEDGOODSFLAG,COLOR,SAFETYSTOCKLEVEL,REORDERPOINT,LISTPRICE,SIZE,WEIGHT,DAYSTOMANUFACTURE,PRODUCTLINE,CLASS,STYLE,MODELNAME,ENGLISHDESCRIPTION,STARTDATE,ENDDATE,STATUS
+505,SYN26-001,39,,,Synthetic Product 1,489.8816,True,Blue,100,75,783.81,,,1,R,M,U,Synthetic Model 1,Synthetic 2026 product number 1,2026-01-01,,Current
+506,SYN26-002,38,,,Synthetic Product 2,1440.9049,True,Black,100,75,2305.45,,,1,R,M,U,Synthetic Model 2,Synthetic 2026 product number 2,2026-01-01,,Current
+507,SYN26-003,39,,,Synthetic Product 3,1284.4069,True,Black,100,75,2055.05,,,1,R,M,U,Synthetic Model 3,Synthetic 2026 product number 3,2026-01-01,,Current
+508,SYN26-004,38,,,Synthetic Product 4,1477.0241,True,Red,100,75,2363.24,,,1,R,M,U,Synthetic Model 4,Synthetic 2026 product number 4,2026-01-01,,Current
+509,SYN26-005,39,,,Synthetic Product 5,1205.7883,True,Blue,100,75,1929.26,,,1,R,M,U,Synthetic Model 5,Synthetic 2026 product number 5,2026-01-01,,Current
+510,SYN26-006,38,,,Synthetic Product 6,1474.5012,True,Silver,100,75,2359.2,,,1,R,M,U,Synthetic Model 6,Synthetic 2026 product number 6,2026-01-01,,Current
+511,SYN26-007,39,,,Synthetic Product 7,515.5184,True,Silver,100,75,824.83,,,1,R,M,U,Synthetic Model 7,Synthetic 2026 product number 7,2026-01-01,,Current
+512,SYN26-008,38,,,Synthetic Product 8,375.0075,True,Blue,100,75,600.01,,,1,R,M,U,Synthetic Model 8,Synthetic 2026 product number 8,2026-01-01,,Current
+513,SYN26-009,39,,,Synthetic Product 9,102.4616,True,Red,100,75,163.94,,,1,R,M,U,Synthetic Model 9,Synthetic 2026 product number 9,2026-01-01,,Current
+514,SYN26-010,38,,,Synthetic Product 10,649.5734,True,Red,100,75,1039.32,,,1,R,M,U,Synthetic Model 10,Synthetic 2026 product number 10,2026-01-01,,Current
+515,SYN26-011,39,,,Synthetic Product 11,355.9829,True,Red,100,75,569.57,,,1,R,M,U,Synthetic Model 11,Synthetic 2026 product number 11,2026-01-01,,Current
+516,SYN26-012,38,,,Synthetic Product 12,1175.2227,True,Black,100,75,1880.36,,,1,R,M,U,Synthetic Model 12,Synthetic 2026 product number 12,2026-01-01,,Current
+517,SYN26-013,39,,,Synthetic Product 13,1336.1892,True,Blue,100,75,2137.9,,,1,R,M,U,Synthetic Model 13,Synthetic 2026 product number 13,2026-01-01,,Current
+518,SYN26-014,38,,,Synthetic Product 14,723.4354,True,Red,100,75,1157.5,,,1,R,M,U,Synthetic Model 14,Synthetic 2026 product number 14,2026-01-01,,Current
+519,SYN26-015,39,,,Synthetic Product 15,933.5224,True,Red,100,75,1493.64,,,1,R,M,U,Synthetic Model 15,Synthetic 2026 product number 15,2026-01-01,,Current
+520,SYN26-016,38,,,Synthetic Product 16,1456.3121,True,Blue,100,75,2330.1,,,1,R,M,U,Synthetic Model 16,Synthetic 2026 product number 16,2026-01-01,,Current
+521,SYN26-017,39,,,Synthetic Product 17,776.5138,True,Silver,100,75,1242.42,,,1,R,M,U,Synthetic Model 17,Synthetic 2026 product number 17,2026-01-01,,Current
+522,SYN26-018,38,,,Synthetic Product 18,767.3136,True,Black,100,75,1227.7,,,1,R,M,U,Synthetic Model 18,Synthetic 2026 product number 18,2026-01-01,,Current
+523,SYN26-019,39,,,Synthetic Product 19,1178.793,True,Black,100,75,1886.07,,,1,R,M,U,Synthetic Model 19,Synthetic 2026 product number 19,2026-01-01,,Current
+524,SYN26-020,38,,,Synthetic Product 20,1316.865,True,Red,100,75,2106.98,,,1,R,M,U,Synthetic Model 20,Synthetic 2026 product number 20,2026-01-01,,Current

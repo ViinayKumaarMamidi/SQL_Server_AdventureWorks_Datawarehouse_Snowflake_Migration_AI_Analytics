@@ -1,0 +1,51 @@
+RESELLERKEY,GEOGRAPHYKEY,RESELLERALTERNATEKEY,BUSINESSTYPE,RESELLERNAME,NUMBEREMPLOYEES,PRODUCTLINE,ADDRESSLINE1,ADDRESSLINE2,ANNUALSALES,BANKNAME,ANNUALREVENUE,YEAROPENED
+702,516,9000001,Warehouse,Synthetic Bike Store 1,54,Road,1 Synthetic Avenue,,2500000.0,International Bank,250000.0,1996
+751,248,9000050,Value Added Reseller,Synthetic Bike Store 50,94,Touring,50 Synthetic Avenue,,1400000.0,International Bank,140000.0,2010
+750,368,9000049,Warehouse,Synthetic Bike Store 49,12,Mountain,49 Synthetic Avenue,,1900000.0,International Bank,190000.0,2004
+749,431,9000048,Specialty Bike Shop,Synthetic Bike Store 48,81,Road,48 Synthetic Avenue,,2200000.0,Primary Bank & Reserve,220000.0,2004
+748,175,9000047,Value Added Reseller,Synthetic Bike Store 47,81,Touring,47 Synthetic Avenue,,500000.0,Primary Bank & Reserve,50000.0,2020
+747,152,9000046,Value Added Reseller,Synthetic Bike Store 46,71,Road,46 Synthetic Avenue,,2600000.0,International Bank,260000.0,2017
+746,183,9000045,Warehouse,Synthetic Bike Store 45,78,Road,45 Synthetic Avenue,,2400000.0,International Bank,240000.0,2019
+745,211,9000044,Specialty Bike Shop,Synthetic Bike Store 44,73,Road,44 Synthetic Avenue,,1100000.0,Primary Bank & Reserve,110000.0,1996
+744,210,9000043,Value Added Reseller,Synthetic Bike Store 43,15,Mountain,43 Synthetic Avenue,,400000.0,United Security,40000.0,2009
+743,261,9000042,Value Added Reseller,Synthetic Bike Store 42,24,Touring,42 Synthetic Avenue,,2000000.0,International Bank,200000.0,1997
+742,471,9000041,Value Added Reseller,Synthetic Bike Store 41,85,Road,41 Synthetic Avenue,,700000.0,Primary Bank & Reserve,70000.0,2025
+741,444,9000040,Specialty Bike Shop,Synthetic Bike Store 40,62,Mountain,40 Synthetic Avenue,,2100000.0,International Bank,210000.0,2011
+740,91,9000039,Value Added Reseller,Synthetic Bike Store 39,23,Mountain,39 Synthetic Avenue,,700000.0,Primary Bank & Reserve,70000.0,2020
+739,419,9000038,Value Added Reseller,Synthetic Bike Store 38,39,Road,38 Synthetic Avenue,,1100000.0,United Security,110000.0,1991
+738,2,9000037,Warehouse,Synthetic Bike Store 37,84,Touring,37 Synthetic Avenue,,1900000.0,International Bank,190000.0,1991
+737,417,9000036,Warehouse,Synthetic Bike Store 36,11,Mountain,36 Synthetic Avenue,,1900000.0,International Bank,190000.0,2016
+736,323,9000035,Value Added Reseller,Synthetic Bike Store 35,88,Touring,35 Synthetic Avenue,,1600000.0,United Security,160000.0,2023
+735,655,9000034,Value Added Reseller,Synthetic Bike Store 34,97,Touring,34 Synthetic Avenue,,1100000.0,United Security,110000.0,1993
+734,225,9000033,Warehouse,Synthetic Bike Store 33,58,Touring,33 Synthetic Avenue,,300000.0,Primary Bank & Reserve,30000.0,1998
+733,490,9000032,Warehouse,Synthetic Bike Store 32,27,Mountain,32 Synthetic Avenue,,1900000.0,International Bank,190000.0,2023
+732,655,9000031,Value Added Reseller,Synthetic Bike Store 31,27,Road,31 Synthetic Avenue,,2800000.0,Primary Bank & Reserve,280000.0,2003
+731,157,9000030,Warehouse,Synthetic Bike Store 30,25,Mountain,30 Synthetic Avenue,,1800000.0,United Security,180000.0,2007
+730,440,9000029,Warehouse,Synthetic Bike Store 29,93,Mountain,29 Synthetic Avenue,,2400000.0,International Bank,240000.0,2005
+729,644,9000028,Value Added Reseller,Synthetic Bike Store 28,7,Mountain,28 Synthetic Avenue,,400000.0,International Bank,40000.0,2016
+728,451,9000027,Specialty Bike Shop,Synthetic Bike Store 27,12,Touring,27 Synthetic Avenue,,1700000.0,Primary Bank & Reserve,170000.0,2014
+727,413,9000026,Specialty Bike Shop,Synthetic Bike Store 26,49,Mountain,26 Synthetic Avenue,,2000000.0,Primary Bank & Reserve,200000.0,2007
+726,442,9000025,Value Added Reseller,Synthetic Bike Store 25,63,Mountain,25 Synthetic Avenue,,3000000.0,Primary Bank & Reserve,300000.0,1992
+725,123,9000024,Value Added Reseller,Synthetic Bike Store 24,31,Road,24 Synthetic Avenue,,2800000.0,United Security,280000.0,2013
+724,465,9000023,Specialty Bike Shop,Synthetic Bike Store 23,78,Mountain,23 Synthetic Avenue,,1900000.0,United Security,190000.0,2007
+723,670,9000022,Specialty Bike Shop,Synthetic Bike Store 22,10,Touring,22 Synthetic Avenue,,1700000.0,United Security,170000.0,2004
+722,353,9000021,Warehouse,Synthetic Bike Store 21,32,Road,21 Synthetic Avenue,,2800000.0,Primary Bank & Reserve,280000.0,2014
+721,429,9000020,Specialty Bike Shop,Synthetic Bike Store 20,65,Road,20 Synthetic Avenue,,1700000.0,Primary Bank & Reserve,170000.0,2006
+720,87,9000019,Specialty Bike Shop,Synthetic Bike Store 19,48,Touring,19 Synthetic Avenue,,1400000.0,International Bank,140000.0,2003
+719,387,9000018,Value Added Reseller,Synthetic Bike Store 18,37,Road,18 Synthetic Avenue,,2900000.0,United Security,290000.0,1996
+718,306,9000017,Specialty Bike Shop,Synthetic Bike Store 17,37,Road,17 Synthetic Avenue,,900000.0,Primary Bank & Reserve,90000.0,2011
+717,194,9000016,Specialty Bike Shop,Synthetic Bike Store 16,25,Mountain,16 Synthetic Avenue,,700000.0,United Security,70000.0,1996
+716,390,9000015,Value Added Reseller,Synthetic Bike Store 15,65,Mountain,15 Synthetic Avenue,,2500000.0,Primary Bank & Reserve,250000.0,1998
+715,536,9000014,Specialty Bike Shop,Synthetic Bike Store 14,27,Mountain,14 Synthetic Avenue,,2600000.0,International Bank,260000.0,2015
+714,574,9000013,Warehouse,Synthetic Bike Store 13,50,Mountain,13 Synthetic Avenue,,2200000.0,International Bank,220000.0,2006
+713,265,9000012,Warehouse,Synthetic Bike Store 12,22,Road,12 Synthetic Avenue,,1200000.0,Primary Bank & Reserve,120000.0,2022
+712,621,9000011,Specialty Bike Shop,Synthetic Bike Store 11,66,Mountain,11 Synthetic Avenue,,2500000.0,United Security,250000.0,2019
+711,330,9000010,Warehouse,Synthetic Bike Store 10,93,Touring,10 Synthetic Avenue,,2800000.0,International Bank,280000.0,2007
+710,296,9000009,Value Added Reseller,Synthetic Bike Store 9,15,Touring,9 Synthetic Avenue,,1200000.0,Primary Bank & Reserve,120000.0,2018
+709,124,9000008,Warehouse,Synthetic Bike Store 8,40,Road,8 Synthetic Avenue,,1600000.0,United Security,160000.0,2006
+708,541,9000007,Specialty Bike Shop,Synthetic Bike Store 7,48,Road,7 Synthetic Avenue,,300000.0,Primary Bank & Reserve,30000.0,2001
+707,607,9000006,Warehouse,Synthetic Bike Store 6,90,Mountain,6 Synthetic Avenue,,1500000.0,Primary Bank & Reserve,150000.0,1996
+706,677,9000005,Warehouse,Synthetic Bike Store 5,17,Touring,5 Synthetic Avenue,,700000.0,International Bank,70000.0,1996
+705,647,9000004,Specialty Bike Shop,Synthetic Bike Store 4,8,Mountain,4 Synthetic Avenue,,1100000.0,International Bank,110000.0,1997
+704,36,9000003,Value Added Reseller,Synthetic Bike Store 3,27,Mountain,3 Synthetic Avenue,,1200000.0,United Security,120000.0,2019
+703,567,9000002,Warehouse,Synthetic Bike Store 2,23,Road,2 Synthetic Avenue,,2800000.0,International Bank,280000.0,2007
