@@ -1,0 +1,81 @@
+name: SV_PRODUCT_SALES
+description: AdventureWorks product category performance by year and channel
+execute_as: OWNER
+tables:
+  - name: PRODUCT_SALES
+    synonyms:
+      - product mix
+      - category sales
+    description: "Yearly sales and profit by product category, subcategory and channel"
+    base_table:
+      database: ADVENTUREWORKS_REPORTING
+      schema: DBO
+      table: AGG_SALES_BY_PRODUCT_CATEGORY_YEAR
+    primary_key:
+      columns:
+        - CALENDARYEAR
+        - PRODUCT_CATEGORY
+        - PRODUCT_SUBCATEGORY
+        - CHANNEL
+    dimensions:
+      - name: CALENDAR_YEAR
+        synonyms:
+          - year
+        expr: CALENDARYEAR
+        data_type: "NUMBER(38,0)"
+        access_modifier: public_access
+      - name: CHANNEL
+        synonyms:
+          - sales channel
+        description: Internet or Reseller
+        expr: CHANNEL
+        data_type: VARCHAR(8)
+        access_modifier: public_access
+      - name: PRODUCT_CATEGORY
+        synonyms:
+          - category
+        description: "Bikes, Components, Clothing, Accessories (Unknown = product without subcategory)"
+        expr: PRODUCT_CATEGORY
+        data_type: VARCHAR(16777216)
+        access_modifier: public_access
+      - name: PRODUCT_SUBCATEGORY
+        synonyms:
+          - subcategory
+        description: "e.g. Mountain Bikes, Road Bikes, Helmets"
+        expr: PRODUCT_SUBCATEGORY
+        data_type: VARCHAR(16777216)
+        access_modifier: public_access
+    metrics:
+      - name: GROSS_MARGIN_PCT
+        synonyms:
+          - margin
+        expr: "ROUND(DIV0(SUM(GROSS_PROFIT), SUM(SALES_AMOUNT)) * 100, 2)"
+        access_modifier: public_access
+      - name: ORDER_LINE_ORDERS
+        description: Orders per category row; an order with several categories is counted once per category
+        expr: SUM(ORDER_COUNT)
+        access_modifier: public_access
+      - name: TOTAL_GROSS_PROFIT
+        synonyms:
+          - profit
+        expr: SUM(GROSS_PROFIT)
+        access_modifier: public_access
+      - name: TOTAL_PRODUCT_COST
+        synonyms:
+          - cost
+        expr: SUM(PRODUCT_COST)
+        access_modifier: public_access
+      - name: TOTAL_SALES
+        synonyms:
+          - revenue
+          - sales
+        expr: SUM(SALES_AMOUNT)
+        access_modifier: public_access
+      - name: TOTAL_UNITS_SOLD
+        synonyms:
+          - units
+          - quantity
+        expr: SUM(UNITS_SOLD)
+        access_modifier: public_access
+module_custom_instructions:
+  sql_generation: Years 2011-2014 are real data; 2026 is synthetic. order_line_orders double-counts orders that span categories - prefer total_sales and total_units_sold for comparisons.

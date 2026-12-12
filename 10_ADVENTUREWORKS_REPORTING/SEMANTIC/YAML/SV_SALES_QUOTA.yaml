@@ -1,0 +1,95 @@
+name: SV_SALES_QUOTA
+description: AdventureWorks sales person quota attainment (reseller channel)
+execute_as: OWNER
+tables:
+  - name: QUOTA
+    synonyms:
+      - quota attainment
+      - sales targets
+    description: Reseller sales vs quota per sales person and quarter
+    base_table:
+      database: ADVENTUREWORKS_REPORTING
+      schema: DBO
+      table: AGG_SALES_QUOTA_ATTAINMENT
+    primary_key:
+      columns:
+        - EMPLOYEEKEY
+        - CALENDARYEAR
+        - CALENDARQUARTER
+    dimensions:
+      - name: CALENDAR_QUARTER
+        synonyms:
+          - quarter
+        expr: CALENDARQUARTER
+        data_type: "NUMBER(38,0)"
+        access_modifier: public_access
+      - name: CALENDAR_YEAR
+        synonyms:
+          - year
+        expr: CALENDARYEAR
+        data_type: "NUMBER(38,0)"
+        access_modifier: public_access
+      - name: EMPLOYEE_KEY
+        expr: EMPLOYEEKEY
+        data_type: "NUMBER(38,0)"
+        access_modifier: public_access
+      - name: JOB_TITLE
+        synonyms:
+          - title
+        expr: TITLE
+        data_type: VARCHAR(16777216)
+        access_modifier: public_access
+      - name: SALES_PERSON
+        synonyms:
+          - sales rep
+          - salesperson
+          - employee
+        expr: SALES_PERSON
+        data_type: VARCHAR(16777216)
+        access_modifier: public_access
+      - name: TERRITORY
+        synonyms:
+          - region
+        description: Sales person territory; NULL for managers without a territory
+        expr: TERRITORY
+        data_type: VARCHAR(16777216)
+        access_modifier: public_access
+    metrics:
+      - name: QUOTA_ATTAINMENT_PCT
+        synonyms:
+          - attainment
+          - percent of quota
+        description: Sales / quota x 100 (0 when there is no quota)
+        expr: "ROUND(DIV0(SUM(SALES_AMOUNT), SUM(QUOTA_AMOUNT)) * 100, 2)"
+        access_modifier: public_access
+      - name: SALES_PEOPLE_COUNT
+        synonyms:
+          - number of sales people
+        expr: COUNT(DISTINCT EMPLOYEEKEY)
+        access_modifier: public_access
+      - name: TOTAL_ORDERS
+        synonyms:
+          - orders
+        expr: SUM(ORDER_COUNT)
+        access_modifier: public_access
+      - name: TOTAL_QUOTA
+        synonyms:
+          - quota
+          - target
+        expr: SUM(QUOTA_AMOUNT)
+        access_modifier: public_access
+      - name: TOTAL_SALES
+        synonyms:
+          - actual sales
+          - sales
+        expr: SUM(SALES_AMOUNT)
+        access_modifier: public_access
+      - name: VARIANCE_TO_QUOTA
+        synonyms:
+          - variance
+          - gap to quota
+        description: Positive = above quota
+        expr: SUM(SALES_AMOUNT) - SUM(QUOTA_AMOUNT)
+        access_modifier: public_access
+module_custom_instructions:
+  sql_generation: "Attainment must be computed from summed sales and summed quota (quota_attainment_pct), never by averaging row percentages. Some quarters have sales but no quota. 2026 is synthetic."

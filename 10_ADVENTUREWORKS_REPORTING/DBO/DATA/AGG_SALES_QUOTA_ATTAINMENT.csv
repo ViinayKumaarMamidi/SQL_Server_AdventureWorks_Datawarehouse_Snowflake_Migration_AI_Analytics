@@ -1,0 +1,268 @@
+EMPLOYEEKEY,SALES_PERSON,TITLE,TERRITORY,CALENDARYEAR,CALENDARQUARTER,QUOTA_AMOUNT,SALES_AMOUNT,ORDER_COUNT,VARIANCE_TO_QUOTA,QUOTA_ATTAINMENT_PCT
+291,Salesperson1 Synthetic,Sales Representative,Australia,2026,2,977000.00,560329.72,37,-416670.28,57.35
+275,Michael Blythe,Sales Representative,Northeast,2026,3,451000.00,435204.01,35,-15795.99,96.50
+293,Salesperson3 Synthetic,Sales Representative,Germany,2026,3,494000.00,471733.22,39,-22266.78,95.49
+293,Salesperson3 Synthetic,Sales Representative,Germany,2026,1,355000.00,439712.25,36,84712.25,123.86
+290,Ranjit Varkey Chudukatil,Sales Representative,France,2026,4,770000.00,683265.12,38,-86734.88,88.74
+290,Ranjit Varkey Chudukatil,Sales Representative,France,2026,3,917000.00,420247.60,42,-496752.40,45.83
+293,Salesperson3 Synthetic,Sales Representative,Germany,2026,2,794000.00,588440.09,36,-205559.91,74.11
+289,Jae Pak,Sales Representative,United Kingdom,2026,4,733000.00,233302.72,17,-499697.28,31.83
+275,Michael Blythe,Sales Representative,Northeast,2026,1,656000.00,512348.69,36,-143651.31,78.10
+290,Ranjit Varkey Chudukatil,Sales Representative,France,2026,1,213000.00,368114.40,32,155114.40,172.82
+282,José Saraiva,Sales Representative,Canada,2026,2,573000.00,420690.40,38,-152309.60,73.42
+277,Jillian Carson,Sales Representative,Central,2013,4,714000.00,658049.43,49,-55950.57,92.16
+279,Tsvi Reiter,Sales Representative,Southeast,2013,4,538000.00,487011.58,40,-50988.42,90.52
+286,Lynn Tsoflias,Sales Representative,Australia,2013,3,389000.00,331559.46,24,-57440.54,85.23
+284,Tete Mensa-Annan,Sales Representative,Northwest,2013,4,454000.00,363836.12,25,-90163.88,80.14
+283,David Campbell,Sales Representative,Northwest,2026,1,286000.00,444481.04,36,158481.04,155.41
+294,Salesperson4 Synthetic,Sales Representative,Synthetic Region,2026,1,136000.00,505483.51,34,369483.51,371.68
+276,Linda Mitchell,Sales Representative,Southwest,2026,4,440000.00,476631.34,33,36631.34,108.33
+283,David Campbell,Sales Representative,Northwest,2026,2,371000.00,473751.82,33,102751.82,127.70
+284,Tete Mensa-Annan,Sales Representative,Northwest,2026,4,159000.00,234945.05,26,75945.05,147.76
+275,Michael Blythe,Sales Representative,Northeast,2012,4,729000.00,644959.22,30,-84040.78,88.47
+275,Michael Blythe,Sales Representative,Northeast,2011,3,556000.00,348807.31,28,-207192.69,62.74
+289,Jae Pak,Sales Representative,United Kingdom,2013,2,1506000.00,1127946.77,40,-378053.23,74.90
+276,Linda Mitchell,Sales Representative,Southwest,2013,2,1525000.00,1230961.56,36,-294038.44,80.72
+277,Jillian Carson,Sales Representative,Central,2012,3,1352000.00,1156716.64,41,-195283.36,85.56
+279,Tsvi Reiter,Sales Representative,Southeast,2013,1,572000.00,511124.12,38,-60875.88,89.36
+274,Stephen Jiang,North American Sales Manager,,2012,2,70000.00,103863.00,8,33863.00,148.38
+295,Salesperson5 Synthetic,Sales Representative,Central,2026,4,370000.00,368676.66,27,-1323.34,99.64
+279,Tsvi Reiter,Sales Representative,Southeast,2012,3,647000.00,568003.95,36,-78996.05,87.79
+283,David Campbell,Sales Representative,Northwest,2012,2,483000.00,363856.15,17,-119143.85,75.33
+282,José Saraiva,Sales Representative,Canada,2013,1,247000.00,231990.93,14,-15009.07,93.92
+288,Rachel Valdez,Sales Representative,Germany,2013,3,566000.00,508242.77,33,-57757.23,89.80
+274,Stephen Jiang,North American Sales Manager,,2013,2,263000.00,130892.58,4,-132107.42,49.77
+278,Garrett Vargas,Sales Representative,Canada,2014,1,390000.00,290535.95,24,-99464.05,74.50
+289,Jae Pak,Sales Representative,United Kingdom,2026,1,901000.00,708985.23,42,-192014.77,78.69
+285,Syed Abbas,Pacific Sales Manager,,2026,4,129000.00,516575.91,36,387575.91,400.45
+279,Tsvi Reiter,Sales Representative,Southeast,2026,1,772000.00,365447.55,35,-406552.45,47.34
+283,David Campbell,Sales Representative,Northwest,2011,3,353000.00,240723.06,10,-112276.94,68.19
+282,José Saraiva,Sales Representative,Canada,2026,3,147000.00,483415.69,35,336415.69,328.85
+292,Salesperson2 Synthetic,Sales Representative,Northeast,2026,3,556000.00,302077.41,31,-253922.59,54.33
+287,Amy Alberts,European Sales Manager,,2026,1,260000.00,537048.19,34,277048.19,206.56
+290,Ranjit Varkey Chudukatil,Sales Representative,France,2013,1,404000.00,304924.62,16,-99075.38,75.48
+275,Michael Blythe,Sales Representative,Northeast,2013,2,1575000.00,1025678.80,43,-549321.20,65.12
+289,Jae Pak,Sales Representative,United Kingdom,2013,4,883000.00,934646.03,45,51646.03,105.85
+281,Shu Ito,Sales Representative,Southwest,2014,1,724000.00,557816.48,26,-166183.52,77.05
+282,José Saraiva,Sales Representative,Canada,2012,3,452000.00,408414.81,16,-43585.19,90.36
+287,Amy Alberts,European Sales Manager,,2013,1,110000.00,45458.34,3,-64541.66,41.33
+291,Salesperson1 Synthetic,Sales Representative,Australia,2026,4,418000.00,305353.07,29,-112646.93,73.05
+282,José Saraiva,Sales Representative,Canada,2011,4,583000.00,546962.21,25,-36037.79,93.82
+281,Shu Ito,Sales Representative,Southwest,2013,3,684000.00,668519.54,26,-15480.46,97.74
+285,Syed Abbas,Pacific Sales Manager,,2013,4,7000.00,36471.30,5,29471.30,521.02
+275,Michael Blythe,Sales Representative,Northeast,2014,1,869000.00,687240.40,43,-181759.60,79.08
+276,Linda Mitchell,Sales Representative,Southwest,2011,3,781000.00,459539.36,19,-321460.64,58.84
+275,Michael Blythe,Sales Representative,Northeast,2011,4,502000.00,463253.60,29,-38746.40,92.28
+288,Rachel Valdez,Sales Representative,Germany,2013,2,728000.00,371973.20,21,-356026.80,51.10
+283,David Campbell,Sales Representative,Northwest,2012,1,267000.00,397533.71,14,130533.71,148.89
+287,Amy Alberts,European Sales Manager,,2014,1,1000.00,56637.75,3,55637.75,5663.77
+282,José Saraiva,Sales Representative,Canada,2011,2,525000.00,106251.73,5,-418748.27,20.24
+280,Pamela Ansman-Wolfe,Sales Representative,Northwest,2011,3,469000.00,224635.62,9,-244364.38,47.90
+278,Garrett Vargas,Sales Representative,Canada,2011,2,244000.00,9109.17,2,-234890.83,3.73
+279,Tsvi Reiter,Sales Representative,Southeast,2013,2,950000.00,594429.61,40,-355570.39,62.57
+287,Amy Alberts,European Sales Manager,,2012,3,15000.00,12648.13,2,-2351.87,84.32
+289,Jae Pak,Sales Representative,United Kingdom,2014,1,1329000.00,943212.53,44,-385787.47,70.97
+278,Garrett Vargas,Sales Representative,Canada,2026,4,133000.00,575705.42,38,442705.42,432.86
+279,Tsvi Reiter,Sales Representative,Southeast,2011,2,669000.00,104419.33,8,-564580.67,15.61
+281,Shu Ito,Sales Representative,Southwest,2012,1,493000.00,511479.35,17,18479.35,103.75
+286,Lynn Tsoflias,Sales Representative,Australia,2014,2,0.00,227344.98,15,227344.98,
+281,Shu Ito,Sales Representative,Southwest,2011,2,460000.00,59708.32,3,-400291.68,12.98
+274,Stephen Jiang,North American Sales Manager,,2014,1,187000.00,140931.44,6,-46068.56,75.36
+284,Tete Mensa-Annan,Sales Representative,Northwest,2014,2,0.00,143383.00,10,143383.00,
+287,Amy Alberts,European Sales Manager,,2013,4,116000.00,263208.03,10,147208.03,226.90
+281,Shu Ito,Sales Representative,Southwest,2011,3,549000.00,416163.17,15,-132836.83,75.80
+283,David Campbell,Sales Representative,Northwest,2011,2,226000.00,69473.00,5,-156527.00,30.74
+280,Pamela Ansman-Wolfe,Sales Representative,Northwest,2011,2,165000.00,24432.61,1,-140567.39,14.81
+291,Salesperson1 Synthetic,Sales Representative,Australia,2026,1,803000.00,393908.59,24,-409091.41,49.05
+286,Lynn Tsoflias,Sales Representative,Australia,2026,4,692000.00,434948.53,32,-257051.47,62.85
+279,Tsvi Reiter,Sales Representative,Southeast,2026,2,692000.00,491770.22,31,-200229.78,71.07
+281,Shu Ito,Sales Representative,Southwest,2026,3,312000.00,344117.10,27,32117.10,110.29
+278,Garrett Vargas,Sales Representative,Canada,2026,1,767000.00,399144.76,33,-367855.24,52.04
+280,Pamela Ansman-Wolfe,Sales Representative,Northwest,2026,3,996000.00,486968.38,31,-509031.62,48.89
+276,Linda Mitchell,Sales Representative,Southwest,2026,1,377000.00,559452.15,44,182452.15,148.40
+276,Linda Mitchell,Sales Representative,Southwest,2026,2,881000.00,523857.27,42,-357142.73,59.46
+277,Jillian Carson,Sales Representative,Central,2026,4,355000.00,513935.73,41,158935.73,144.77
+276,Linda Mitchell,Sales Representative,Southwest,2012,4,860000.00,877752.71,41,17752.71,102.06
+281,Shu Ito,Sales Representative,Southwest,2026,4,196000.00,542452.94,40,346452.94,276.76
+295,Salesperson5 Synthetic,Sales Representative,Central,2026,1,823000.00,262058.41,29,-560941.59,31.84
+280,Pamela Ansman-Wolfe,Sales Representative,Northwest,2026,2,819000.00,472257.78,40,-346742.22,57.66
+275,Michael Blythe,Sales Representative,Northeast,2026,4,694000.00,412895.77,26,-281104.23,59.50
+290,Ranjit Varkey Chudukatil,Sales Representative,France,2013,4,707000.00,646804.39,26,-60195.61,91.49
+289,Jae Pak,Sales Representative,United Kingdom,2012,2,1898000.00,963345.11,27,-934654.89,50.76
+290,Ranjit Varkey Chudukatil,Sales Representative,France,2014,1,908000.00,748282.31,30,-159717.69,82.41
+283,David Campbell,Sales Representative,Northwest,2013,4,234000.00,328762.24,22,94762.24,140.50
+287,Amy Alberts,European Sales Manager,,2013,3,324000.00,90221.76,8,-233778.24,27.85
+289,Jae Pak,Sales Representative,United Kingdom,2013,3,1419000.00,1034043.93,46,-384956.07,72.87
+277,Jillian Carson,Sales Representative,Central,2014,2,0.00,337986.22,14,337986.22,
+280,Pamela Ansman-Wolfe,Sales Representative,Northwest,2013,3,450000.00,350716.23,6,-99283.77,77.94
+278,Garrett Vargas,Sales Representative,Canada,2014,2,0.00,145413.01,11,145413.01,
+282,José Saraiva,Sales Representative,Canada,2014,1,830000.00,618831.72,29,-211168.28,74.56
+276,Linda Mitchell,Sales Representative,Southwest,2026,3,272000.00,585715.17,39,313715.17,215.34
+281,Shu Ito,Sales Representative,Southwest,2013,2,935000.00,721510.35,26,-213489.65,77.17
+277,Jillian Carson,Sales Representative,Central,2011,2,565000.00,46695.56,4,-518304.44,8.26
+280,Pamela Ansman-Wolfe,Sales Representative,Northwest,2026,1,423000.00,741803.49,38,318803.49,175.37
+274,Stephen Jiang,North American Sales Manager,,2026,1,786000.00,539261.78,43,-246738.22,68.61
+285,Syed Abbas,Pacific Sales Manager,,2026,1,362000.00,510726.33,34,148726.33,141.08
+292,Salesperson2 Synthetic,Sales Representative,Northeast,2026,1,178000.00,307888.47,21,129888.47,172.97
+279,Tsvi Reiter,Sales Representative,Southeast,2014,1,686000.00,554312.56,41,-131687.44,80.80
+275,Michael Blythe,Sales Representative,Northeast,2012,1,550000.00,600029.48,39,50029.48,109.10
+280,Pamela Ansman-Wolfe,Sales Representative,Northwest,2012,2,210000.00,390023.58,13,180023.58,185.73
+286,Lynn Tsoflias,Sales Representative,Australia,2013,4,399000.00,320389.97,25,-78610.03,80.30
+290,Ranjit Varkey Chudukatil,Sales Representative,France,2014,2,0.00,119236.30,9,119236.30,
+290,Ranjit Varkey Chudukatil,Sales Representative,France,2013,2,1262000.00,829395.82,24,-432604.18,65.72
+280,Pamela Ansman-Wolfe,Sales Representative,Northwest,2012,4,190000.00,118845.81,3,-71154.19,62.55
+286,Lynn Tsoflias,Sales Representative,Australia,2013,2,478000.00,184105.70,17,-293894.30,38.52
+278,Garrett Vargas,Sales Representative,Canada,2013,3,453000.00,393787.52,25,-59212.48,86.93
+288,Rachel Valdez,Sales Representative,Germany,2014,2,0.00,136986.25,12,136986.25,
+281,Shu Ito,Sales Representative,Southwest,2026,1,755000.00,596189.23,40,-158810.77,78.97
+274,Stephen Jiang,North American Sales Manager,,2026,4,729000.00,452934.76,41,-276065.24,62.13
+279,Tsvi Reiter,Sales Representative,Southeast,2012,4,571000.00,486127.50,34,-84872.50,85.14
+278,Garrett Vargas,Sales Representative,Canada,2012,3,329000.00,316818.07,22,-12181.93,96.30
+288,Rachel Valdez,Sales Representative,Germany,2014,1,627000.00,444621.69,32,-182378.31,70.91
+286,Lynn Tsoflias,Sales Representative,Australia,2014,1,421000.00,358410.82,28,-62589.18,85.13
+283,David Campbell,Sales Representative,Northwest,2012,4,151000.00,215471.20,16,64471.20,142.70
+283,David Campbell,Sales Representative,Northwest,2013,2,631000.00,358328.99,14,-272671.01,56.79
+282,José Saraiva,Sales Representative,Canada,2012,2,496000.00,307378.88,16,-188621.12,61.97
+284,Tete Mensa-Annan,Sales Representative,Northwest,2013,2,516000.00,258495.64,18,-257504.36,50.10
+277,Jillian Carson,Sales Representative,Central,2013,1,1369000.00,970385.40,44,-398614.60,70.88
+276,Linda Mitchell,Sales Representative,Southwest,2014,2,0.00,282711.04,18,282711.04,
+280,Pamela Ansman-Wolfe,Sales Representative,Northwest,2013,1,224000.00,83579.75,3,-140420.25,37.31
+274,Stephen Jiang,North American Sales Manager,,2012,1,140000.00,112920.93,4,-27079.07,80.66
+290,Ranjit Varkey Chudukatil,Sales Representative,France,2012,2,593000.00,360245.82,11,-232754.18,60.75
+291,Salesperson1 Synthetic,Sales Representative,Australia,2026,3,403000.00,583841.95,40,180841.95,144.87
+276,Linda Mitchell,Sales Representative,Southwest,2013,1,1021000.00,867853.03,42,-153146.97,85.00
+289,Jae Pak,Sales Representative,United Kingdom,2014,2,0.00,439784.05,23,439784.05,
+279,Tsvi Reiter,Sales Representative,Southeast,2012,1,802000.00,1007933.13,40,205933.13,125.68
+279,Tsvi Reiter,Sales Representative,Southeast,2014,2,0.00,232891.86,13,232891.86,
+283,David Campbell,Sales Representative,Northwest,2013,1,284000.00,266073.15,16,-17926.85,93.69
+274,Stephen Jiang,North American Sales Manager,,2013,3,116000.00,180871.28,5,64871.28,155.92
+288,Rachel Valdez,Sales Representative,Germany,2013,4,366000.00,365242.81,32,-757.19,99.79
+276,Linda Mitchell,Sales Representative,Southwest,2013,3,1276000.00,1108320.80,43,-167679.20,86.86
+283,David Campbell,Sales Representative,Northwest,2014,2,0.00,141951.97,5,141951.97,
+281,Shu Ito,Sales Representative,Southwest,2012,4,470000.00,524738.99,20,54738.99,111.65
+274,Stephen Jiang,North American Sales Manager,,2012,4,107000.00,177296.20,3,70296.20,165.70
+283,David Campbell,Sales Representative,Northwest,2014,1,403000.00,348514.35,21,-54485.65,86.48
+285,Syed Abbas,Pacific Sales Manager,,2013,2,132000.00,0.00,0,-132000.00,
+286,Lynn Tsoflias,Sales Representative,Australia,2026,2,972000.00,434264.12,33,-537735.88,44.68
+284,Tete Mensa-Annan,Sales Representative,Northwest,2026,2,235000.00,420472.21,37,185472.21,178.92
+285,Syed Abbas,Pacific Sales Manager,,2026,2,396000.00,544789.37,32,148789.37,137.57
+274,Stephen Jiang,North American Sales Manager,,2026,2,824000.00,423923.07,32,-400076.93,51.45
+294,Salesperson4 Synthetic,Sales Representative,Synthetic Region,2026,3,214000.00,714690.43,45,500690.43,333.97
+282,José Saraiva,Sales Representative,Canada,2026,4,753000.00,752484.01,46,-515.99,99.93
+288,Rachel Valdez,Sales Representative,Germany,2026,2,288000.00,480264.97,41,192264.97,166.76
+283,David Campbell,Sales Representative,Northwest,2026,4,791000.00,544281.29,38,-246718.71,68.81
+287,Amy Alberts,European Sales Manager,,2026,2,688000.00,513885.72,36,-174114.28,74.69
+287,Amy Alberts,European Sales Manager,,2026,3,588000.00,582710.66,40,-5289.34,99.10
+277,Jillian Carson,Sales Representative,Central,2026,1,126000.00,282457.59,30,156457.59,224.17
+278,Garrett Vargas,Sales Representative,Canada,2026,2,795000.00,591618.64,48,-203381.36,74.42
+284,Tete Mensa-Annan,Sales Representative,Northwest,2026,1,638000.00,472886.20,29,-165113.80,74.12
+275,Michael Blythe,Sales Representative,Northeast,2012,3,1324000.00,1142965.43,42,-181034.57,86.33
+289,Jae Pak,Sales Representative,United Kingdom,2013,1,1279000.00,1009427.29,39,-269572.71,78.92
+289,Jae Pak,Sales Representative,United Kingdom,2012,4,938000.00,899969.65,45,-38030.35,95.95
+282,José Saraiva,Sales Representative,Canada,2012,1,583000.00,795860.63,38,212860.63,136.51
+282,José Saraiva,Sales Representative,Canada,2013,4,569000.00,466137.31,23,-102862.69,81.92
+277,Jillian Carson,Sales Representative,Central,2011,4,846000.00,763180.96,29,-82819.04,90.21
+276,Linda Mitchell,Sales Representative,Southwest,2012,2,1355000.00,878631.19,32,-476368.81,64.84
+290,Ranjit Varkey Chudukatil,Sales Representative,France,2013,3,1057000.00,864953.57,28,-192046.43,81.83
+281,Shu Ito,Sales Representative,Southwest,2012,2,1034000.00,533632.34,18,-500367.66,51.61
+282,José Saraiva,Sales Representative,Canada,2013,2,1051000.00,424325.99,21,-626674.01,40.37
+282,José Saraiva,Sales Representative,Canada,2014,2,0.00,425979.11,14,425979.11,
+285,Syed Abbas,Pacific Sales Manager,,2014,1,26000.00,17070.22,2,-8929.78,65.65
+280,Pamela Ansman-Wolfe,Sales Representative,Northwest,2011,4,264000.00,399417.36,12,135417.36,151.29
+280,Pamela Ansman-Wolfe,Sales Representative,Northwest,2026,4,229000.00,606379.65,29,377379.65,264.79
+283,David Campbell,Sales Representative,Northwest,2026,3,850000.00,406197.05,33,-443802.95,47.79
+279,Tsvi Reiter,Sales Representative,Southeast,2026,4,156000.00,322007.62,23,166007.62,206.42
+284,Tete Mensa-Annan,Sales Representative,Northwest,2012,4,281000.00,219851.22,16,-61148.78,78.24
+274,Stephen Jiang,North American Sales Manager,,2011,4,91000.00,6341.55,2,-84658.45,6.97
+294,Salesperson4 Synthetic,Sales Representative,Synthetic Region,2026,2,497000.00,576645.02,33,79645.02,116.03
+277,Jillian Carson,Sales Representative,Central,2026,2,639000.00,649915.14,34,10915.14,101.71
+289,Jae Pak,Sales Representative,United Kingdom,2026,3,567000.00,661797.96,41,94797.96,116.72
+287,Amy Alberts,European Sales Manager,,2026,4,935000.00,117420.34,12,-817579.66,12.56
+283,David Campbell,Sales Representative,Northwest,2012,3,341000.00,311207.66,16,-29792.34,91.26
+287,Amy Alberts,European Sales Manager,,2012,2,93000.00,73732.47,3,-19267.53,79.28
+277,Jillian Carson,Sales Representative,Central,2012,1,952000.00,1161798.21,38,209798.21,122.04
+275,Michael Blythe,Sales Representative,Northeast,2012,2,1429000.00,987502.76,37,-441497.24,69.10
+276,Linda Mitchell,Sales Representative,Southwest,2014,1,1124000.00,988377.48,41,-135622.52,87.93
+288,Rachel Valdez,Sales Representative,Germany,2026,3,346000.00,403644.49,33,57644.49,116.66
+275,Michael Blythe,Sales Representative,Northeast,2013,4,849000.00,848679.75,45,-320.25,99.96
+277,Jillian Carson,Sales Representative,Central,2012,2,1600000.00,1069513.87,37,-530486.13,66.84
+282,José Saraiva,Sales Representative,Canada,2012,4,288000.00,324061.55,16,36061.55,112.52
+278,Garrett Vargas,Sales Representative,Canada,2013,4,280000.00,336983.67,24,56983.67,120.35
+278,Garrett Vargas,Sales Representative,Canada,2013,2,507000.00,367732.46,21,-139267.54,72.53
+284,Tete Mensa-Annan,Sales Representative,Northwest,2012,3,321000.00,221788.38,8,-99211.62,69.09
+288,Rachel Valdez,Sales Representative,Germany,2026,1,814000.00,504626.60,33,-309373.40,61.99
+278,Garrett Vargas,Sales Representative,Canada,2012,2,542000.00,352587.06,17,-189412.94,65.05
+279,Tsvi Reiter,Sales Representative,Southeast,2012,2,734000.00,612371.77,43,-121628.23,83.43
+276,Linda Mitchell,Sales Representative,Southwest,2012,3,1009000.00,1087510.95,42,78510.95,107.78
+287,Amy Alberts,European Sales Manager,,2013,2,184000.00,161203.65,8,-22796.35,87.61
+282,José Saraiva,Sales Representative,Canada,2011,3,767000.00,521793.54,26,-245206.46,68.03
+278,Garrett Vargas,Sales Representative,Canada,2011,3,356000.00,233695.67,13,-122304.33,65.64
+281,Shu Ito,Sales Representative,Southwest,2014,2,0.00,220125.18,11,220125.18,
+285,Syed Abbas,Pacific Sales Manager,,2014,2,0.00,4197.11,2,4197.11,
+280,Pamela Ansman-Wolfe,Sales Representative,Northwest,2013,2,319000.00,204957.77,4,-114042.23,64.25
+293,Salesperson3 Synthetic,Sales Representative,Germany,2026,4,503000.00,277224.48,25,-225775.52,55.11
+277,Jillian Carson,Sales Representative,Central,2026,3,913000.00,438917.44,36,-474082.56,48.07
+292,Salesperson2 Synthetic,Sales Representative,Northeast,2026,4,894000.00,452499.05,27,-441500.95,50.62
+286,Lynn Tsoflias,Sales Representative,Australia,2026,1,244000.00,553669.40,36,309669.40,226.91
+278,Garrett Vargas,Sales Representative,Canada,2026,3,446000.00,399031.96,29,-46968.04,89.47
+275,Michael Blythe,Sales Representative,Northeast,2026,2,595000.00,774166.04,45,179166.04,130.11
+285,Syed Abbas,Pacific Sales Manager,,2026,3,954000.00,455833.66,41,-498166.34,47.78
+282,José Saraiva,Sales Representative,Canada,2026,1,564000.00,539929.79,35,-24070.21,95.73
+278,Garrett Vargas,Sales Representative,Canada,2012,1,341000.00,410517.62,20,69517.62,120.39
+295,Salesperson5 Synthetic,Sales Representative,Central,2026,3,279000.00,647024.96,44,368024.96,231.91
+288,Rachel Valdez,Sales Representative,Germany,2026,4,489000.00,277686.87,24,-211313.13,56.79
+295,Salesperson5 Synthetic,Sales Representative,Central,2026,2,773000.00,385748.73,29,-387251.27,49.90
+281,Shu Ito,Sales Representative,Southwest,2026,2,622000.00,512357.46,34,-109642.54,82.37
+289,Jae Pak,Sales Representative,United Kingdom,2026,2,344000.00,349463.01,22,5463.01,101.59
+294,Salesperson4 Synthetic,Sales Representative,Synthetic Region,2026,4,485000.00,380294.13,25,-104705.87,78.41
+290,Ranjit Varkey Chudukatil,Sales Representative,France,2012,3,409000.00,400092.29,17,-8907.71,97.82
+279,Tsvi Reiter,Sales Representative,Southeast,2013,3,675000.00,595517.47,41,-79482.53,88.22
+277,Jillian Carson,Sales Representative,Central,2012,4,839000.00,929277.85,50,90277.85,110.76
+281,Shu Ito,Sales Representative,Southwest,2013,1,555000.00,468606.86,19,-86393.14,84.43
+275,Michael Blythe,Sales Representative,Northeast,2014,2,0.00,370006.98,19,370006.98,
+280,Pamela Ansman-Wolfe,Sales Representative,Northwest,2014,2,0.00,151113.88,3,151113.88,
+284,Tete Mensa-Annan,Sales Representative,Northwest,2013,3,380000.00,388712.87,23,8712.87,102.29
+287,Amy Alberts,European Sales Manager,,2012,4,33000.00,29649.05,2,-3350.95,89.85
+276,Linda Mitchell,Sales Representative,Southwest,2011,4,665000.00,684700.02,25,19700.02,102.96
+284,Tete Mensa-Annan,Sales Representative,Northwest,2013,1,304000.00,258864.29,16,-45135.71,85.15
+286,Lynn Tsoflias,Sales Representative,Australia,2026,3,352000.00,399919.61,33,47919.61,113.61
+290,Ranjit Varkey Chudukatil,Sales Representative,France,2026,2,558000.00,443708.90,27,-114291.10,79.52
+274,Stephen Jiang,North American Sales Manager,,2026,3,376000.00,539672.28,32,163672.28,143.53
+279,Tsvi Reiter,Sales Representative,Southeast,2026,3,378000.00,660298.62,43,282298.62,174.68
+292,Salesperson2 Synthetic,Sales Representative,Northeast,2026,2,712000.00,500184.89,29,-211815.11,70.25
+277,Jillian Carson,Sales Representative,Central,2014,1,947000.00,702107.19,49,-244892.81,74.14
+274,Stephen Jiang,North American Sales Manager,,2013,4,84000.00,70815.36,2,-13184.64,84.30
+278,Garrett Vargas,Sales Representative,Canada,2013,1,418000.00,291333.16,19,-126666.84,69.70
+281,Shu Ito,Sales Representative,Southwest,2011,4,473000.00,491725.80,15,18725.80,103.96
+285,Syed Abbas,Pacific Sales Manager,,2013,3,40000.00,114785.82,7,74785.82,286.96
+277,Jillian Carson,Sales Representative,Central,2013,2,1171000.00,884285.31,46,-286714.69,75.52
+281,Shu Ito,Sales Representative,Southwest,2012,3,813000.00,724359.87,19,-88640.13,89.10
+283,David Campbell,Sales Representative,Northwest,2013,3,372000.00,398257.99,20,26257.99,107.06
+278,Garrett Vargas,Sales Representative,Canada,2011,4,266000.00,257286.99,15,-8713.01,96.72
+280,Pamela Ansman-Wolfe,Sales Representative,Northwest,2014,1,390000.00,353818.17,6,-36181.83,90.72
+284,Tete Mensa-Annan,Sales Representative,Northwest,2026,3,916000.00,431122.69,35,-484877.31,47.07
+276,Linda Mitchell,Sales Representative,Southwest,2013,4,894000.00,904159.52,41,10159.52,101.14
+275,Michael Blythe,Sales Representative,Northeast,2011,2,367000.00,63762.92,8,-303237.08,17.37
+279,Tsvi Reiter,Sales Representative,Southeast,2011,4,780000.00,837536.67,28,57536.67,107.38
+281,Shu Ito,Sales Representative,Southwest,2013,4,614000.00,528619.30,27,-85380.70,86.09
+277,Jillian Carson,Sales Representative,Central,2013,3,971000.00,884056.14,46,-86943.86,91.05
+276,Linda Mitchell,Sales Representative,Southwest,2012,1,639000.00,991013.83,36,352013.83,155.09
+280,Pamela Ansman-Wolfe,Sales Representative,Northwest,2012,1,301000.00,518999.11,19,217999.11,172.42
+290,Ranjit Varkey Chudukatil,Sales Representative,France,2012,4,217000.00,235953.80,14,18953.80,108.73
+280,Pamela Ansman-Wolfe,Sales Representative,Northwest,2012,3,226000.00,180395.88,10,-45604.12,79.82
+275,Michael Blythe,Sales Representative,Northeast,2013,1,1194000.00,951855.75,42,-242144.25,79.72
+279,Tsvi Reiter,Sales Representative,Southeast,2011,3,917000.00,579333.19,27,-337666.81,63.18
+282,José Saraiva,Sales Representative,Canada,2013,3,707000.00,748429.96,28,41429.96,105.86
+289,Jae Pak,Sales Representative,United Kingdom,2012,3,1262000.00,1150963.28,39,-111036.72,91.20
+278,Garrett Vargas,Sales Representative,Canada,2012,4,239000.00,203646.88,21,-35353.12,85.21
+275,Michael Blythe,Sales Representative,Northeast,2013,3,1218000.00,1159160.60,45,-58839.40,95.17
+274,Stephen Jiang,North American Sales Manager,,2012,3,154000.00,59444.39,7,-94555.61,38.60
+277,Jillian Carson,Sales Representative,Central,2011,3,872000.00,501750.78,26,-370249.22,57.54
+284,Tete Mensa-Annan,Sales Representative,Northwest,2014,1,497000.00,457614.18,24,-39385.82,92.08
+274,Stephen Jiang,North American Sales Manager,,2011,3,7000.00,22584.70,2,15584.70,322.64
+283,David Campbell,Sales Representative,Northwest,2011,4,280000.00,289791.89,13,9791.89,103.50
+280,Pamela Ansman-Wolfe,Sales Representative,Northwest,2013,4,343000.00,324166.83,6,-18833.17,94.51
+274,Stephen Jiang,North American Sales Manager,,2014,2,0.00,37652.92,2,37652.92,
+276,Linda Mitchell,Sales Representative,Southwest,2011,2,637000.00,5475.95,2,-631524.05,0.86
+274,Stephen Jiang,North American Sales Manager,,2013,1,58000.00,48509.51,3,-9490.49,83.64
+274,Stephen Jiang,North American Sales Manager,,2011,2,28000.00,0.00,0,-28000.00,

@@ -1,0 +1,114 @@
+name: SV_INVENTORY
+description: AdventureWorks monthly inventory movements and month-end stock
+execute_as: OWNER
+tables:
+  - name: INVENTORY
+    synonyms:
+      - stock
+      - inventory movements
+    description: Monthly units in/out and month-end balance per product
+    base_table:
+      database: ADVENTUREWORKS_REPORTING
+      schema: DBO
+      table: AGG_INVENTORY_MONTHLY
+    primary_key:
+      columns:
+        - PRODUCTKEY
+        - CALENDARYEAR
+        - MONTHNUMBEROFYEAR
+    dimensions:
+      - name: CALENDAR_YEAR
+        synonyms:
+          - year
+        expr: CALENDARYEAR
+        data_type: "NUMBER(38,0)"
+        access_modifier: public_access
+      - name: MONTH_NAME
+        synonyms:
+          - month
+        expr: ENGLISHMONTHNAME
+        data_type: VARCHAR(16777216)
+        access_modifier: public_access
+      - name: MONTH_NUMBER
+        synonyms:
+          - month number
+        expr: MONTHNUMBEROFYEAR
+        data_type: "NUMBER(38,0)"
+        access_modifier: public_access
+      - name: PRODUCT_CATEGORY
+        synonyms:
+          - category
+        expr: PRODUCT_CATEGORY
+        data_type: VARCHAR(16777216)
+        access_modifier: public_access
+      - name: PRODUCT_KEY
+        expr: PRODUCTKEY
+        data_type: "NUMBER(38,0)"
+        access_modifier: public_access
+      - name: PRODUCT_NAME
+        synonyms:
+          - product
+        expr: ENGLISHPRODUCTNAME
+        data_type: VARCHAR(16777216)
+        access_modifier: public_access
+      - name: PRODUCT_NUMBER
+        synonyms:
+          - SKU
+          - product code
+        expr: PRODUCTALTERNATEKEY
+        data_type: VARCHAR(16777216)
+        access_modifier: public_access
+      - name: PRODUCT_SUBCATEGORY
+        synonyms:
+          - subcategory
+        expr: PRODUCT_SUBCATEGORY
+        data_type: VARCHAR(16777216)
+        access_modifier: public_access
+    metrics:
+      - name: AVG_UNIT_COST
+        synonyms:
+          - unit cost
+        expr: "ROUND(AVG(AVG_UNIT_COST), 4)"
+        access_modifier: public_access
+      - name: CLOSING_BALANCE
+        synonyms:
+          - stock on hand
+          - month end balance
+        description: Month-end running balance; only meaningful within a single month
+        expr: SUM(CLOSING_BALANCE)
+        access_modifier: public_access
+      - name: CLOSING_STOCK_VALUE
+        synonyms:
+          - stock value
+          - inventory value
+        expr: SUM(CLOSING_STOCK_VALUE)
+        access_modifier: public_access
+      - name: MOVEMENT_DAYS
+        description: Days with at least one movement
+        expr: SUM(MOVEMENT_DAYS)
+        access_modifier: public_access
+      - name: NET_CHANGE
+        synonyms:
+          - net movement
+        expr: SUM(NET_CHANGE)
+        access_modifier: public_access
+      - name: PRODUCTS_WITH_MOVEMENTS
+        synonyms:
+          - number of products
+        expr: COUNT(DISTINCT PRODUCTKEY)
+        access_modifier: public_access
+      - name: TOTAL_UNITS_IN
+        synonyms:
+          - received
+          - produced
+          - units in
+        expr: SUM(UNITS_IN)
+        access_modifier: public_access
+      - name: TOTAL_UNITS_OUT
+        synonyms:
+          - shipped
+          - units out
+        expr: SUM(UNITS_OUT)
+        access_modifier: public_access
+module_custom_instructions:
+  sql_generation: "closing_balance and closing_stock_value are point-in-time: always filter or group by a single calendar_year AND month_number before summing them; never add them across months. Balances are derived from transactions and can be negative (known data finding). 2026 is synthetic."

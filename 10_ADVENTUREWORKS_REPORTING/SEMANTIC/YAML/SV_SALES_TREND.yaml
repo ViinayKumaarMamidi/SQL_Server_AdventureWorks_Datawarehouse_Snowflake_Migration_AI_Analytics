@@ -1,0 +1,123 @@
+name: SV_SALES_TREND
+description: "AdventureWorks monthly sales trend by channel (Internet vs Reseller), 2011-2014 plus synthetic 2026"
+execute_as: OWNER
+tables:
+  - name: MONTHLY
+    synonyms:
+      - monthly sales
+      - sales trend
+    description: "Monthly sales, cost, profit, discount, tax and freight by sales channel"
+    base_table:
+      database: ADVENTUREWORKS_REPORTING
+      schema: DBO
+      table: AGG_SALES_MONTHLY_BY_CHANNEL
+    primary_key:
+      columns:
+        - CALENDARYEAR
+        - MONTHNUMBEROFYEAR
+        - CHANNEL
+    dimensions:
+      - name: CALENDAR_YEAR
+        synonyms:
+          - year
+        description: Calendar year of the order date
+        expr: CALENDARYEAR
+        data_type: "NUMBER(38,0)"
+        access_modifier: public_access
+      - name: CHANNEL
+        synonyms:
+          - sales channel
+        description: Internet (online customers) or Reseller (stores)
+        expr: CHANNEL
+        data_type: VARCHAR(8)
+        access_modifier: public_access
+      - name: MONTH_NAME
+        synonyms:
+          - month
+        description: "Month name, e.g. January"
+        expr: ENGLISHMONTHNAME
+        data_type: VARCHAR(16777216)
+        access_modifier: public_access
+      - name: MONTH_NUMBER
+        synonyms:
+          - month number
+        description: Month 1-12
+        expr: MONTHNUMBEROFYEAR
+        data_type: "NUMBER(38,0)"
+        access_modifier: public_access
+    metrics:
+      - name: AVG_ORDER_VALUE
+        synonyms:
+          - AOV
+          - average order value
+        description: Sales / orders
+        expr: "ROUND(DIV0(SUM(SALES_AMOUNT), SUM(ORDER_COUNT)), 2)"
+        access_modifier: public_access
+      - name: GROSS_MARGIN_PCT
+        synonyms:
+          - margin
+          - margin %
+        description: Gross profit / sales x 100
+        expr: "ROUND(DIV0(SUM(GROSS_PROFIT), SUM(SALES_AMOUNT)) * 100, 2)"
+        access_modifier: public_access
+      - name: TOTAL_DISCOUNT
+        synonyms:
+          - discounts
+        description: Discount given
+        expr: SUM(DISCOUNT_AMOUNT)
+        access_modifier: public_access
+      - name: TOTAL_FREIGHT
+        synonyms:
+          - shipping
+          - freight
+        description: Freight amount
+        expr: SUM(FREIGHT_AMOUNT)
+        access_modifier: public_access
+      - name: TOTAL_GROSS_PROFIT
+        synonyms:
+          - profit
+          - gross profit
+        description: Sales minus product cost
+        expr: SUM(GROSS_PROFIT)
+        access_modifier: public_access
+      - name: TOTAL_ORDERS
+        synonyms:
+          - orders
+          - number of orders
+        description: Distinct sales orders
+        expr: SUM(ORDER_COUNT)
+        access_modifier: public_access
+      - name: TOTAL_ORDER_LINES
+        description: Order lines
+        expr: SUM(ORDER_LINES)
+        access_modifier: public_access
+      - name: TOTAL_PRODUCT_COST
+        synonyms:
+          - cost
+          - COGS
+        description: Standard product cost of the units sold
+        expr: SUM(PRODUCT_COST)
+        access_modifier: public_access
+      - name: TOTAL_SALES
+        synonyms:
+          - revenue
+          - sales
+          - sales amount
+        description: Sales amount after discount
+        expr: SUM(SALES_AMOUNT)
+        access_modifier: public_access
+      - name: TOTAL_TAX
+        synonyms:
+          - tax
+        description: Tax amount
+        expr: SUM(TAX_AMOUNT)
+        access_modifier: public_access
+      - name: TOTAL_UNITS_SOLD
+        synonyms:
+          - quantity
+          - units
+        description: Units sold
+        expr: SUM(UNITS_SOLD)
+        access_modifier: public_access
+module_custom_instructions:
+  sql_generation: Years 2011-2014 are real AdventureWorks data; 2026 is synthetic test data - mention this when 2026 is included. Sort time series by calendar_year then month_number. Round money to 2 decimals.

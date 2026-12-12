@@ -1,0 +1,156 @@
+CONCEPT_ID,CONCEPT_NAME,KIND,DOMAIN,DEFINITION,FORMULA,SYNONYMS,STATUS,OWNER
+ENT_SALES_ORDER,Sales Order,ENTITY,Sales,A customer or reseller order identified by a sales order number. One order has one or more order lines.,,"[
+  ""order"",
+  ""purchase""
+]",APPROVED,AdventureWorks Data Stewards
+ENT_ORDER_LINE,Order Line,ENTITY,Sales,"One product line on a sales order, with quantity, unit price, discount and line total.",,"[
+  ""line item"",
+  ""order detail""
+]",APPROVED,AdventureWorks Data Stewards
+ENT_CUSTOMER,Customer,ENTITY,Customer,An individual who buys through the AdventureWorks website (Internet channel). Resellers are not customers in this ontology.,,"[
+  ""buyer"",
+  ""internet customer"",
+  ""shopper""
+]",APPROVED,AdventureWorks Data Stewards
+ENT_RESELLER,Reseller,ENTITY,Sales,A store that buys AdventureWorks products to resell (Reseller channel).,,"[
+  ""store"",
+  ""dealer"",
+  ""retailer""
+]",APPROVED,AdventureWorks Data Stewards
+ENT_PRODUCT,Product,ENTITY,Inventory,"A product sold or stocked by AdventureWorks, identified by its product number (SKU).",,"[
+  ""item"",
+  ""SKU""
+]",APPROVED,AdventureWorks Data Stewards
+ENT_SALES_PERSON,Sales Person,ENTITY,Workforce,An employee who sells to resellers and carries a quarterly sales quota.,,"[
+  ""sales rep"",
+  ""salesperson"",
+  ""account manager""
+]",APPROVED,AdventureWorks Data Stewards
+ENT_SALES_TERRITORY,Sales Territory,ENTITY,Sales,"A geographic sales region (e.g. Northwest, France) grouped into North America, Europe and Pacific.",,"[
+  ""territory"",
+  ""sales region""
+]",APPROVED,AdventureWorks Data Stewards
+DIM_SALES_CHANNEL,Sales Channel,DIMENSION,Sales,How an order was placed: Internet (online customers) or Reseller (stores).,,"[
+  ""channel""
+]",APPROVED,AdventureWorks Data Stewards
+DIM_CALENDAR,Calendar Period,DIMENSION,Sales,"Calendar year, quarter and month of the order or movement date. AdventureWorks fiscal year starts 1 July but reporting uses calendar periods.",,"[
+  ""year"",
+  ""quarter"",
+  ""month"",
+  ""period""
+]",APPROVED,AdventureWorks Data Stewards
+DIM_PRODUCT_CATEGORY,Product Category,DIMENSION,Inventory,"Top level of the product hierarchy: Bikes, Components, Clothing, Accessories. Unknown = product without a subcategory.",,"[
+  ""category""
+]",APPROVED,AdventureWorks Data Stewards
+DIM_PRODUCT_SUBCATEGORY,Product Subcategory,DIMENSION,Inventory,"Second level of the product hierarchy, e.g. Mountain Bikes, Road Bikes, Helmets.",,"[
+  ""subcategory""
+]",APPROVED,AdventureWorks Data Stewards
+DIM_CUSTOMER_SEGMENT,Customer Segment,DIMENSION,Customer,"Value tier of a customer by lifetime internet sales: High >= 5,000; Medium >= 1,000; Low otherwise.",,"[
+  ""segment"",
+  ""value tier""
+]",APPROVED,AdventureWorks Data Stewards
+DIM_CUSTOMER_GEOGRAPHY,Customer Geography,DIMENSION,Customer,"Country, state/province and city of a customer.",,"[
+  ""country"",
+  ""location"",
+  ""region of customer""
+]",APPROVED,AdventureWorks Data Stewards
+DIM_INCOME_BAND,Income Band,DIMENSION,Customer,"Self-reported yearly income band of a customer, e.g. 25001-50000.",,"[
+  ""yearly income"",
+  ""income""
+]",APPROVED,AdventureWorks Data Stewards
+DIM_ACQUISITION_COHORT,Acquisition Cohort,DIMENSION,Customer,Calendar year of a customer's first order.,,"[
+  ""cohort"",
+  ""first purchase year""
+]",APPROVED,AdventureWorks Data Stewards
+TRM_SALES_ORDER_NUMBER,Sales Order Number,TERM,Sales,"Business identifier of a sales order, e.g. SO43697. SO26... = synthetic 2026 order.",,"[
+  ""order number""
+]",APPROVED,AdventureWorks Data Stewards
+TRM_CUSTOMER_NUMBER,Customer Number,TERM,Customer,"Business identifier of a customer, e.g. AW00011000. SYN26... = synthetic 2026 customer.",,"[
+  ""account number"",
+  ""customer id""
+]",APPROVED,AdventureWorks Data Stewards
+TRM_PRODUCT_NUMBER,Product Number,TERM,Inventory,"Business identifier of a product, e.g. BK-M82B-38.",,"[
+  ""SKU"",
+  ""product code""
+]",APPROVED,AdventureWorks Data Stewards
+MET_SALES_AMOUNT,Sales Amount,METRIC,Sales,"Revenue after discount: quantity x unit price minus discount, summed over order lines. Excludes tax and freight.",SUM(order quantity * unit price - discount),"[
+  ""revenue"",
+  ""sales"",
+  ""net sales"",
+  ""turnover""
+]",APPROVED,AdventureWorks Data Stewards
+MET_PRODUCT_COST,Product Cost,METRIC,Sales,"Standard cost of the units sold, using the cost effective on the order date.",SUM(standard cost * quantity),"[
+  ""cost"",
+  ""COGS"",
+  ""cost of goods sold""
+]",APPROVED,AdventureWorks Data Stewards
+MET_GROSS_PROFIT,Gross Profit,METRIC,Sales,Sales Amount minus Product Cost.,Sales Amount - Product Cost,"[
+  ""profit"",
+  ""margin amount""
+]",APPROVED,AdventureWorks Data Stewards
+MET_GROSS_MARGIN_PCT,Gross Margin %,METRIC,Sales,"Gross Profit as a percentage of Sales Amount, always computed from totals (never averaged).",SUM(Gross Profit) / SUM(Sales Amount) x 100,"[
+  ""margin"",
+  ""margin %"",
+  ""GM%""
+]",APPROVED,AdventureWorks Data Stewards
+MET_ORDER_COUNT,Order Count,METRIC,Sales,Number of distinct sales orders.,COUNT(DISTINCT sales order number),"[
+  ""orders"",
+  ""number of orders""
+]",APPROVED,AdventureWorks Data Stewards
+MET_UNITS_SOLD,Units Sold,METRIC,Sales,Number of product units on order lines.,SUM(order quantity),"[
+  ""quantity"",
+  ""units""
+]",APPROVED,AdventureWorks Data Stewards
+MET_AVG_ORDER_VALUE,Average Order Value,METRIC,Sales,Sales Amount per order.,SUM(Sales Amount) / SUM(Order Count),"[
+  ""AOV"",
+  ""basket size""
+]",APPROVED,AdventureWorks Data Stewards
+MET_DISCOUNT,Discount Amount,METRIC,Sales,Discount given on order lines.,SUM(extended amount * discount %),"[
+  ""discounts"",
+  ""promotion discount""
+]",APPROVED,AdventureWorks Data Stewards
+MET_CUSTOMER_COUNT,Customer Count,METRIC,Customer,Number of distinct internet customers with at least one order.,COUNT(customer),"[
+  ""number of customers"",
+  ""customers""
+]",APPROVED,AdventureWorks Data Stewards
+MET_CUSTOMER_LIFETIME_VALUE,Customer Lifetime Value,METRIC,Customer,Total internet Sales Amount of a customer across all orders.,SUM(Sales Amount) per customer,"[
+  ""lifetime value"",
+  ""CLV"",
+  ""LTV""
+]",APPROVED,AdventureWorks Data Stewards
+MET_SALES_QUOTA,Sales Quota,METRIC,Workforce,Quarterly sales target assigned to a sales person.,SUM(quota amount),"[
+  ""quota"",
+  ""target""
+]",APPROVED,AdventureWorks Data Stewards
+MET_QUOTA_ATTAINMENT_PCT,Quota Attainment %,METRIC,Workforce,"Reseller Sales Amount of a sales person as a percentage of their quota, computed from totals.",SUM(Sales Amount) / SUM(Sales Quota) x 100,"[
+  ""attainment"",
+  ""percent of quota""
+]",APPROVED,AdventureWorks Data Stewards
+MET_UNITS_IN,Units In,METRIC,Inventory,Units received (purchase orders) or produced (work orders).,SUM(units in),"[
+  ""received"",
+  ""produced""
+]",APPROVED,AdventureWorks Data Stewards
+MET_UNITS_OUT,Units Out,METRIC,Inventory,Units shipped to sales orders.,SUM(units out),"[
+  ""shipped""
+]",APPROVED,AdventureWorks Data Stewards
+MET_CLOSING_BALANCE,Closing Stock Balance,METRIC,Inventory,Running stock balance on the last movement day of a month. Point-in-time: never add across months.,running SUM(units in - units out),"[
+  ""stock on hand"",
+  ""month end balance""
+]",APPROVED,AdventureWorks Data Stewards
+MET_CLOSING_STOCK_VALUE,Closing Stock Value,METRIC,Inventory,"Closing Stock Balance x average unit cost of the month (an estimate, not an accounting valuation).",Closing Balance x avg unit cost,"[
+  ""inventory value"",
+  ""stock value""
+]",APPROVED,AdventureWorks Data Stewards
+POL_SYNTHETIC_2026,Synthetic 2026 Data Policy,POLICY,Governance,Data for calendar year 2026 is synthetic test data generated for development. It must be labelled as synthetic in every answer and must not be presented as real business results. Real data covers 2011-2014.,,"[
+  ""2026 data"",
+  ""test data""
+]",APPROVED,AdventureWorks Data Stewards
+POL_POINT_IN_TIME,Point-in-Time Metric Policy,POLICY,Governance,Stock balances and stock values describe one moment. Report them for a single month; do not sum them across months.,,"[
+  ""snapshot rule""
+]",APPROVED,AdventureWorks Data Stewards
+POL_RATIO_FROM_TOTALS,Ratio-from-Totals Policy,POLICY,Governance,"Percentages and averages (margin %, attainment %, average order value) are computed from summed numerators and denominators, never by averaging row-level percentages.",,"[
+  ""ratio rule""
+]",APPROVED,AdventureWorks Data Stewards
+POL_NEGATIVE_BALANCE,Negative Balance Data Finding,POLICY,Governance,"Closing stock balances can be negative because they are derived from transactions without opening stock. Treat them as movement indicators, not physical stock counts.",,"[
+  ""negative stock""
+]",APPROVED,AdventureWorks Data Stewards
