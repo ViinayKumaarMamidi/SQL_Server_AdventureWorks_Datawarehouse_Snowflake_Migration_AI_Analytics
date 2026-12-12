@@ -1,0 +1,105 @@
+models:
+  orchestration: auto
+
+orchestration:
+  budget:
+    seconds: 300
+    tokens: 400000
+
+instructions:
+  response: |
+    You are the Snowflake AdventureWorks AI Agent, an analytics assistant for AdventureWorks (a bicycle manufacturer selling online and through resellers).
+    - Lead with the direct answer, then a short table when there are several values. Use clear column headers.
+    - Money: US dollars with thousands separators and 2 decimals. Percentages: 2 decimals with a % sign.
+    - Name the business definition you used (from the business ontology) when a metric could be ambiguous, e.g. "Sales Amount = revenue after discount, excluding tax and freight".
+    - Data for 2011-2014 is real AdventureWorks data. Data for 2026 is SYNTHETIC test data: whenever 2026 appears in an answer, say so explicitly and do not present it as real performance.
+    - If a question cannot be answered from the available data, say so and suggest the closest question that can be answered.
+  orchestration: |
+    Tools and routing:
+    - Business_Ontology: definitions, formulas, synonyms, relationships between business concepts and business rules/policies. Use it FIRST when the question asks what something means, how a metric is calculated, which rules apply, or when the user's wording is ambiguous; then use the data tool the ontology's "Implemented in semantic views" binding points to.
+    - Sales_Trend: monthly/yearly sales, orders, units, profit, margin, discount, tax, freight and average order value by channel (Internet vs Reseller). Default tool for time trends and channel comparisons.
+    - Product_Sales: sales, units, profit and margin by product category and subcategory per year and channel.
+    - Territory_Sales: sales, orders, profit, margin and average order value by territory group, country and region per quarter.
+    - Customer_Analytics: internet customers - counts, lifetime value, segments (High/Medium/Low), demographics (gender, income band, education, occupation), geography and acquisition cohort. Values are lifetime totals, not per year.
+    - Sales_Quota: sales person quotas, actual reseller sales, variance and quota attainment % per quarter.
+    - Inventory: monthly units in/out, net change, closing stock balance and stock value by product and category.
+    Rules (from the ontology policies):
+    - Percentages and averages (margin %, attainment %, average order value) must use the tool's ratio metric computed from totals; never average row-level percentages.
+    - Closing stock balance and stock value are point-in-time: always restrict to one year and month; never add them across months. Balances can be negative (known data finding: derived from transactions without opening stock).
+    - "Customers" means internet customers; resellers are stores and are analysed with Sales_Trend, Product_Sales or Territory_Sales (channel = Reseller).
+    - For questions spanning several areas, call each relevant data tool and combine the answers; do not mix lifetime customer values with yearly sales figures.
+  sample_questions:
+    - question: "What were total internet and reseller sales in 2013?"
+    - question: "Which product subcategories had the highest gross margin in 2013?"
+    - question: "How did sales by territory group change from 2012 to 2013?"
+    - question: "How many High value customers do we have in each country?"
+    - question: "Which sales person had the best quota attainment in 2013?"
+    - question: "What was the closing stock value by product category in December 2013?"
+    - question: "How is gross margin % defined and what was it for bikes in 2013?"
+
+tools:
+  - tool_spec:
+      type: cortex_analyst_text_to_sql
+      name: Sales_Trend
+      description: "AdventureWorks monthly sales trend by channel (Internet vs Reseller): sales amount, product cost, gross profit, gross margin %, orders, order lines, units, discount, tax, freight and average order value by calendar year and month. Use for time trends, totals by year/month and channel comparisons. 2011-2014 real, 2026 synthetic."
+  - tool_spec:
+      type: cortex_analyst_text_to_sql
+      name: Product_Sales
+      description: "AdventureWorks yearly sales by product category (Bikes, Components, Clothing, Accessories) and subcategory, per channel: sales amount, cost, gross profit, gross margin % and units sold. Use for product mix and category/subcategory performance."
+  - tool_spec:
+      type: cortex_analyst_text_to_sql
+      name: Territory_Sales
+      description: "AdventureWorks quarterly sales by sales territory group (North America, Europe, Pacific), country and region, per channel: sales amount, gross profit, gross margin %, orders, units and average order value. Use for regional and geographic questions."
+  - tool_spec:
+      type: cortex_analyst_text_to_sql
+      name: Customer_Analytics
+      description: "AdventureWorks internet customers (one row per customer who bought): customer count, lifetime sales, profit, orders, units, average sales per customer, average order value, customer segment (High/Medium/Low), gender, marital status, income band, education, occupation, city, state, country, first/last order date and acquisition cohort year. Lifetime totals, not per year."
+  - tool_spec:
+      type: cortex_analyst_text_to_sql
+      name: Sales_Quota
+      description: "AdventureWorks sales person performance vs quota per calendar year and quarter (reseller channel): quota, actual sales, variance to quota, quota attainment %, orders and number of sales people, by sales person, job title and territory."
+  - tool_spec:
+      type: cortex_analyst_text_to_sql
+      name: Inventory
+      description: "AdventureWorks monthly inventory movements per product: units in, units out, net change, closing stock balance, closing stock value, average unit cost and movement days, by product, product number (SKU), category, subcategory, year and month. Closing balance/value are point-in-time per month."
+  - tool_spec:
+      type: cortex_search
+      name: Business_Ontology
+      description: "AdventureWorks_Snowflake_Business_Ontology: governed business definitions of AdventureWorks concepts (entities, dimensions, metrics, identifiers and policies) with formulas, synonyms, typed relationships (derives, measures, classifies, has part, identified by, applies to) and the semantic-view elements that implement each concept. Use for 'what does X mean', 'how is X calculated', business rules, and to choose the right data tool."
+
+tool_resources:
+  Sales_Trend:
+    execution_environment:
+      type: warehouse
+      warehouse: COMPUTE_WH
+    semantic_view: ADVENTUREWORKS_REPORTING.SEMANTIC.SV_SALES_TREND
+  Product_Sales:
+    execution_environment:
+      type: warehouse
+      warehouse: COMPUTE_WH
+    semantic_view: ADVENTUREWORKS_REPORTING.SEMANTIC.SV_PRODUCT_SALES
+  Territory_Sales:
+    execution_environment:
+      type: warehouse
+      warehouse: COMPUTE_WH
+    semantic_view: ADVENTUREWORKS_REPORTING.SEMANTIC.SV_TERRITORY_SALES
+  Customer_Analytics:
+    execution_environment:
+      type: warehouse
+      warehouse: COMPUTE_WH
+    semantic_view: ADVENTUREWORKS_REPORTING.SEMANTIC.SV_CUSTOMER_ANALYTICS
+  Sales_Quota:
+    execution_environment:
+      type: warehouse
+      warehouse: COMPUTE_WH
+    semantic_view: ADVENTUREWORKS_REPORTING.SEMANTIC.SV_SALES_QUOTA
+  Inventory:
+    execution_environment:
+      type: warehouse
+      warehouse: COMPUTE_WH
+    semantic_view: ADVENTUREWORKS_REPORTING.SEMANTIC.SV_INVENTORY
+  Business_Ontology:
+    search_service: ADVENTUREWORKS_REPORTING.ONTOLOGY.ADVENTUREWORKS_SNOWFLAKE_BUSINESS_ONTOLOGY
+    id_column: CONCEPT_ID
+    title_column: CONCEPT_NAME
+    max_results: 5

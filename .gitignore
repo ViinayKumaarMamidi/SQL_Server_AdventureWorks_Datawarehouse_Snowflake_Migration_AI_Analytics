@@ -1,0 +1,10 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Local secrets and machine-specific settings - never commit
+00_Connection_Details/
+*.env
+connections.toml
+.vscode/
